@@ -17,21 +17,6 @@ nav{display:flex;justify-content:space-between;align-items:center}
 .nl{display:flex;list-style:none;gap:24px}
 .nl a{text-decoration:none;color:var(--d);font-size:.9rem;font-weight:600}
 .nl a:hover{color:var(--t)}
-</style>
-</head><body>
-<header>
-  <nav class="ct">
-    <a href="#" class="logo">Nolasco Agência</a>
-    <ul class="nl">
-      <li><a href="#sv">Serviços</a></li>
-      <li><a href="#cases">Cases</a></li>
-      <li><a href="#ab">Sobre</a></li>
-      <li><a href="#rv">Clientes</a></li>
-      <li><a href="#cn">Contato</a></li>
-    </ul>
-  </nav>
-</header>
-<style>
 .hero{background:linear-gradient(135deg,var(--t) 0%,var(--c) 100%);padding:90px 0 70px;text-align:center}
 .hero-tag{font-size:.7rem;color:rgba(255,255,255,.6);letter-spacing:3px;text-transform:uppercase;margin-bottom:14px}
 .hero h1{font-size:2.8rem;color:white;line-height:1.15;margin-bottom:16px;max-width:650px;margin-left:auto;margin-right:auto}
@@ -57,16 +42,6 @@ section{padding:80px 0}
 .sc svg{width:32px;height:32px;fill:none;stroke:rgba(255,255,255,.9);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;margin-bottom:12px;display:block}
 .sn{font-family:'Inter',sans-serif;font-size:.72rem;font-weight:800;letter-spacing:1px;margin-bottom:6px}
 .sd{font-size:.82rem;opacity:.9;line-height:1.5}
-.masonry{columns:3;column-gap:14px}
-.mcard{break-inside:avoid;margin-bottom:14px;border-radius:16px;overflow:hidden;position:relative;cursor:pointer}
-.mcard img{width:100%;display:block;transition:transform .4s}
-.mcard:hover img{transform:scale(1.04)}
-.moverlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(44,24,16,.88) 0%,transparent 55%);opacity:0;transition:opacity .3s;display:flex;flex-direction:column;justify-content:flex-end;padding:20px}
-.mcard:hover .moverlay{opacity:1}
-.mnicho{font-size:.65rem;color:rgba(255,255,255,.7);letter-spacing:2px;text-transform:uppercase;font-weight:700;margin-bottom:4px}
-.mnome{font-family:'Inter',sans-serif;font-size:1rem;font-weight:800;color:white;margin-bottom:8px}
-.mtags{display:flex;flex-wrap:wrap;gap:4px}
-.mtag{background:rgba(255,255,255,.15);color:rgba(255,255,255,.9);font-size:.65rem;padding:2px 8px;border-radius:20px}
 .cases{background:white}
 .case-featured{border-radius:16px;overflow:hidden;border:.5px solid var(--s);margin-bottom:48px}
 .case-featured-inner{display:grid;grid-template-columns:1fr 1fr}
@@ -82,6 +57,16 @@ section{padding:80px 0}
 .metric-box{background:white;border-radius:10px;padding:12px;text-align:center;border:.5px solid var(--s)}
 .metric-val{font-family:'Inter',sans-serif;font-size:1.3rem;font-weight:800;color:var(--t);display:block}
 .metric-lbl{font-size:.7rem;color:var(--w);margin-top:2px}
+.masonry{columns:3;column-gap:14px}
+.mcard{break-inside:avoid;margin-bottom:14px;border-radius:16px;overflow:hidden;position:relative;cursor:pointer}
+.mcard img{width:100%;display:block;transition:transform .4s}
+.mcard:hover img{transform:scale(1.04)}
+.moverlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(44,24,16,.88) 0%,transparent 55%);opacity:0;transition:opacity .3s;display:flex;flex-direction:column;justify-content:flex-end;padding:20px}
+.mcard:hover .moverlay{opacity:1}
+.mnicho{font-size:.65rem;color:rgba(255,255,255,.7);letter-spacing:2px;text-transform:uppercase;font-weight:700;margin-bottom:4px}
+.mnome{font-family:'Inter',sans-serif;font-size:1rem;font-weight:800;color:white;margin-bottom:8px}
+.mtags{display:flex;flex-wrap:wrap;gap:4px}
+.mtag{background:rgba(255,255,255,.15);color:rgba(255,255,255,.9);font-size:.65rem;padding:2px 8px;border-radius:20px}
 .port-item{border-radius:12px;overflow:hidden;aspect-ratio:1;position:relative}
 .port-item img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .3s}
 .port-item:hover img{transform:scale(1.05)}
@@ -140,142 +125,45 @@ section{padding:80px 0}
 footer{background:var(--b);padding:28px 0;border-top:.5px solid var(--s);text-align:center}
 footer p{font-size:.85rem;color:var(--w)}
 @media(max-width:768px){.nl{display:none}.hero h1{font-size:2rem}.sg{grid-template-columns:1fr 1fr}.case-featured-inner{grid-template-columns:1fr}.masonry{columns:2}.fw-grid{grid-template-columns:1fr 1fr}.rg,.resg{grid-template-columns:1fr}.pb{display:none}.port-grid{grid-template-columns:1fr 1fr}.agencia-grid{grid-template-columns:1fr 1fr}.manifesto-lista{grid-template-columns:1fr}.manifesto-titulo{font-size:1.8rem}}
-</style><div class="hero">
-  <div class="ct">
-    <div class="hero-tag">Social Media · Marketing · Estratégia</div>
-    <h1>Estratégias de conteúdo para <span>o seu negócio crescer</span></h1>
-    <div class="hero-sub">Contando histórias que conectam 🤎</div>
-    <p>Conteúdo pensado, planejado e executado por gente que entende do seu negócio. Sem terceirizar sua marca pra quem só sabe postar bonito.</p>
-    <a href="#cn" class="hbtn">Falar com a Gabi</a>
-  </div>
-</div>
+</style>
+</head>
+<body>
+<header><nav class="ct"><a href="#" class="logo">Nolasco Agência</a><ul class="nl"><li><a href="#sv">Serviços</a></li><li><a href="#cases">Cases</a></li><li><a href="#ab">Sobre</a></li><li><a href="#rv">Clientes</a></li><li><a href="#cn">Contato</a></li></ul></nav></header>
+<div class="hero"><div class="ct"><div class="hero-tag">Social Media · Marketing · Estratégia</div><h1>Estratégias de conteúdo para <span>o seu negócio crescer</span></h1><div class="hero-sub">Contando histórias que conectam 🤎</div><p>Conteúdo pensado, planejado e executado por gente que entende do seu negócio. Sem terceirizar sua marca pra quem só sabe postar bonito.</p><a href="#cn" class="hbtn">Falar com a Gabi</a></div></div>
+<div class="ps"><div class="ct"><div class="pi"><img src="https://i.imgur.com/US1zwtb.jpg" class="pp" alt="Gabrielle Nolasco"><div><div class="pn">Gabrielle Nolasco</div></div><div class="pb"><span class="bdg">+40 Clientes</span><span class="bdg">5 Anos</span><span class="bdg">Meta Certified</span></div></div></div></div><section class="sv" id="sv"><div class="ct"><div class="sl">O que fazemos</div><h2 class="st">O que a gente faz de verdade</h2><div class="sg"><div class="sc"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="m22 6-10 7L2 6"/></svg><div class="sn">SOCIAL MEDIA</div><div class="sd">Gestão completa de redes sociais para aumentar engajamento, alcance e suas vendas.</div></div><div class="sc"><svg viewBox="0 0 24 24"><path d="m15 10 4.553-2.276A1 1 0 0 1 21 8.618v6.764a1 1 0 0 1-1.447.894L15 14M5 18h8a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2Z"/></svg><div class="sn">STORYMAKER</div><div class="sd">Cobertura completa do seu evento com conteúdo pronto para você usar.</div></div><div class="sc"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg><div class="sn">CONSULTORIA</div><div class="sd">Consultoria hands on: estratégia + execução + resultados.</div></div><div class="sc"><svg viewBox="0 0 24 24"><path d="M3 3v18h18M7 16l4-4 4 4 6-6"/></svg><div class="sn">GESTÃO DE TRÁFEGO PAGO</div><div class="sd">Especialistas em Meta Ads, para quem quer resultados e não só alcance.</div></div><div class="sc"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.071 4.929a10 10 0 0 1 0 14.142M4.929 4.929a10 10 0 0 0 0 14.142"/></svg><div class="sn">IDENTIDADE VISUAL</div><div class="sd">Criamos ou realinhamos a sua identidade visual para comunicar o DNA da sua marca.</div></div><div class="sc"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h6M7 16h4"/></svg><div class="sn">LANDING PAGES</div><div class="sd">Landing Pages estratégicas que transformam visitantes em clientes qualificados.</div></div><div class="sc"><svg viewBox="0 0 24 24"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg><div class="sn">EDIÇÃO DE VÍDEOS</div><div class="sd">Edição profissional de vídeos para reels, stories e campanhas que geram resultado.</div></div><div class="sc"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg><div class="sn">DESIGN</div><div class="sd">Design estratégico para comunicação visual que representa sua marca com consistência.</div></div></div></div></section>
 
-<div class="ps">
-  <div class="ct">
-    <div class="pi">
-      <img src="https://i.imgur.com/US1zwtb.jpg" class="pp" alt="Gabrielle Nolasco">
-      <div><div class="pn">Gabrielle Nolasco</div></div>
-      <div class="pb">
-        <span class="bdg">+40 Clientes</span>
-        <span class="bdg">5 Anos</span>
-        <span class="bdg">Meta Certified</span>
-      </div>
-    </div>
-  </div>
-</div>
+<section class="cases" id="cases"><div class="ct"><div class="sl">Portfólio</div><h2 class="st">Cases de sucesso</h2>
+<div class="case-featured"><div class="case-featured-inner"><div class="case-featured-img"><img src="https://i.imgur.com/4lIbZAN.jpeg" alt="Lu Embalagens"></div><div class="case-info"><div class="case-tag">✨ Case em Destaque</div><div class="case-title">Lu Embalagens</div><div class="case-sub">Gestão 360° de Redes Sociais</div><div class="case-tags"><span class="case-tag-item">Planejamento estratégico</span><span class="case-tag-item">Captação e produção</span><span class="case-tag-item">Edição</span><span class="case-tag-item">Copywriting</span><span class="case-tag-item">Gestão diária</span><span class="case-tag-item">Análise de métricas</span></div><div class="case-metrics"><div class="metric-box"><span class="metric-val">+30%</span><div class="metric-lbl">vendas no site</div></div><div class="metric-box"><span class="metric-val">+15%</span><div class="metric-lbl">conversas qualificadas</div></div><div class="metric-box"><span class="metric-val">2,8K</span><div class="metric-lbl">cliques em links</div></div><div class="metric-box"><span class="metric-val">12K+</span><div class="metric-lbl">interações no perfil</div></div></div></div></div></div>
 
-<section class="sv" id="sv">
-  <div class="ct">
-    <div class="sl">O que fazemos</div>
-    <h2 class="st">O que a gente faz de verdade</h2>
-    <div class="sg">
-      <div class="sc"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="m22 6-10 7L2 6"/></svg><div class="sn">SOCIAL MEDIA</div><div class="sd">Gestão completa de redes sociais para aumentar engajamento, alcance e suas vendas.</div></div>
-      <div class="sc"><svg viewBox="0 0 24 24"><path d="m15 10 4.553-2.276A1 1 0 0 1 21 8.618v6.764a1 1 0 0 1-1.447.894L15 14M5 18h8a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2Z"/></svg><div class="sn">STORYMAKER</div><div class="sd">Cobertura completa do seu evento com conteúdo pronto para você usar.</div></div>
-      <div class="sc"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg><div class="sn">CONSULTORIA</div><div class="sd">Consultoria hands on: estratégia + execução + resultados.</div></div>
-      <div class="sc"><svg viewBox="0 0 24 24"><path d="M3 3v18h18M7 16l4-4 4 4 6-6"/></svg><div class="sn">GESTÃO DE TRÁFEGO PAGO</div><div class="sd">Especialistas em Meta Ads, para quem quer resultados e não só alcance.</div></div>
-      <div class="sc"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.071 4.929a10 10 0 0 1 0 14.142M4.929 4.929a10 10 0 0 0 0 14.142"/></svg><div class="sn">IDENTIDADE VISUAL</div><div class="sd">Criamos ou realinhamos a sua identidade visual para comunicar o DNA da sua marca.</div></div>
-      <div class="sc"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h6M7 16h4"/></svg><div class="sn">LANDING PAGES</div><div class="sd">Landing Pages estratégicas que transformam visitantes em clientes qualificados.</div></div>
-      <div class="sc"><svg viewBox="0 0 24 24"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg><div class="sn">EDIÇÃO DE VÍDEOS</div><div class="sd">Edição profissional de vídeos para reels, stories e campanhas que geram resultado.</div></div>
-      <div class="sc"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg><div class="sn">DESIGN</div><div class="sd">Design estratégico para comunicação visual que representa sua marca com consistência.</div></div>
-    </div>
-  </div>
-</section>    <div style="margin-top:60px">
-      <div class="sl">Outros projetos</div>
-      <h2 class="st">Mais do nosso trabalho</h2>
-      <div class="port-grid">
-        <div class="port-item"><img src="https://i.ibb.co/x8z71VSd/Imagem-do-Whats-App-de-2025-10-27-s-19-11-20-7c540f51.jpg" alt="Cândido Lima"><div class="port-overlay"><div class="port-label">Cândido Lima · Advocacia</div></div></div>
-        <div class="port-item"><img src="https://i.ibb.co/wF5cWfTj/Imagem-do-Whats-App-de-2025-10-27-s-19-11-21-546ea9dd.jpg" alt="CMRD"><div class="port-overlay"><div class="port-label">CMRD Advogados</div></div></div>
-        <div class="port-item"><img src="https://i.ibb.co/JjvXRZk4/Imagem-do-Whats-App-de-2025-10-27-s-19-11-21-849a509f.jpg" alt="Dra Márcia"><div class="port-overlay"><div class="port-label">Dra. Márcia Fonseca</div></div></div>
-        <div class="port-item"><img src="https://i.ibb.co/G3PWftNy/Imagem-do-Whats-App-de-2025-10-27-s-19-11-20-2e8733cf.jpg" alt="Rembrandt"><div class="port-overlay"><div class="port-label">Rembrandt Asfora · Advocacia</div></div></div>
-      </div>
-    </div>
-    <div style="margin-top:60px">
-      <div class="sl">Projetos em parceria</div>
-      <h2 class="st">Colaboração com Agências</h2>
-      <div class="agencia-grid">
-        <div class="port-item"><img src="https://i.imgur.com/KdUTB4S.jpeg" alt="P1"><div class="port-overlay"><div class="port-label">Branding & Identidade Visual</div></div></div>
-        <div class="port-item"><img src="https://i.imgur.com/XM1dBQL.jpeg" alt="P2"><div class="port-overlay"><div class="port-label">Estratégia de Conteúdo</div></div></div>
-        <div class="port-item"><img src="https://i.imgur.com/j6xDSIU.jpeg" alt="P3"><div class="port-overlay"><div class="port-label">Conteúdo Educativo</div></div></div>
-        <div class="port-item"><img src="https://i.imgur.com/WHP4hji.jpeg" alt="P4"><div class="port-overlay"><div class="port-label">Posicionamento Digital</div></div></div>
-        <div class="port-item"><img src="https://i.imgur.com/LSVWcZ9.jpeg" alt="P5"><div class="port-overlay"><div class="port-label">Design & Criatividade</div></div></div>
-      </div>
-      <div class="agencia-note">💼 Alguns projetos apresentados nesta seção foram desenvolvidos em colaboração com agências, onde atuei especificamente em copywriting, roteiros e estratégia de conteúdo.</div>
-    </div>
-  </div>
-</section><section class="ab" id="ab">
-  <div class="ct">
-    <div class="sl">Quem somos</div>
-    <h2 class="manifesto-titulo">Conteúdo com propósito, <span>posicionamento com resultado</span></h2>
-    <p class="manifesto-texto">5 anos cuidando de marcas de verdade, em nichos que exigem cuidado, saúde, gastronomia, construção civil, advocacia, educação e muito mais. Cada segmento tem sua própria linguagem, e a gente não usa a mesma fórmula pra todo mundo.</p>
-    <div class="manifesto-lista">
-      <div class="manifesto-item"><div class="manifesto-dot"></div><p>A gente entende o seu nicho antes de postar qualquer coisa</p></div>
-      <div class="manifesto-item"><div class="manifesto-dot"></div><p>Construímos presença que gera confiança, não só curtida</p></div>
-      <div class="manifesto-item"><div class="manifesto-dot"></div><p>Trazemos gente nova pro seu perfil, com intenção</p></div>
-      <div class="manifesto-item"><div class="manifesto-dot"></div><p>Cada conteúdo nasce de estratégia, não de desespero</p></div>
-      <div class="manifesto-item" style="grid-column:span 2"><div class="manifesto-dot"></div><p>Você tem acompanhamento constante, não silêncio até o próximo relatório</p></div>
-    </div>
-  </div>
-</section>
+<div class="masonry">
+<div class="mcard"><img src="https://i.imgur.com/C0rSRwK.jpg" alt="Ana Vilela"><div class="moverlay"><div class="mnicho">Biomédica · Estética</div><div class="mnome">Dra. Ana Vilela</div><div class="mtags"><span class="mtag">Captação</span><span class="mtag">Edição</span><span class="mtag">Gestão</span></div></div></div>
+<div class="mcard"><img src="https://i.imgur.com/aNePuHt.jpg" alt="FM&V"><div class="moverlay"><div class="mnicho">Advocacia · Jurídico</div><div class="mnome">FM&V Advocacia</div><div class="mtags"><span class="mtag">Estratégia de Conteúdo</span><span class="mtag">Calendário Editorial</span></div></div></div>
+<div class="mcard"><img src="https://i.imgur.com/MmVtEyf.jpg" alt="Dra Maria Tereza"><div class="moverlay"><div class="mnicho">Medicina · Obstetrícia</div><div class="mnome">Dra. Maria Tereza</div><div class="mtags"><span class="mtag">Calendário Editorial</span></div></div></div>
+<div class="mcard"><img src="https://i.imgur.com/Grsm1tK.jpg" alt="Amanda Dias"><div class="moverlay"><div class="mnicho">Biomédica · Estética</div><div class="mnome">Dra. Amanda Dias</div><div class="mtags"><span class="mtag">Captação</span><span class="mtag">Edição</span><span class="mtag">Gestão</span></div></div></div>
+<div class="mcard"><img src="https://i.imgur.com/qifGxpO.jpg" alt="VK Burguer"><div class="moverlay"><div class="mnicho">Alimentação · Gastronomia</div><div class="mnome">VK Burguer</div><div class="mtags"><span class="mtag">Captação</span><span class="mtag">Edição</span><span class="mtag">Gestão</span></div></div></div>
+<div class="mcard"><img src="https://i.imgur.com/cXcNvcU.jpg" alt="Bianco"><div class="moverlay"><div class="mnicho">Serviços · Lavanderia</div><div class="mnome">Bianco Lavanderias</div><div class="mtags"><span class="mtag">Estratégia de Conteúdo</span><span class="mtag">Calendário Editorial</span></div></div></div>
+<div class="mcard"><img src="https://i.imgur.com/NGE5bm6.jpg" alt="ADR"><div class="moverlay"><div class="mnicho">Imobiliário · Incorporadora</div><div class="mnome">ADR Empreendimentos</div><div class="mtags"><span class="mtag">Calendário Editorial</span></div></div></div>
+<div class="mcard"><img src="https://i.ibb.co/mFzBDC59/Imagem-do-Whats-App-de-2025-10-27-s-19-11-20-1db38a55.jpg" alt="Natália França"><div class="moverlay"><div class="mnicho">Nutrição · Segurança Alimentar</div><div class="mnome">Natália França</div><div class="mtags"><span class="mtag">Captação</span><span class="mtag">Edição</span><span class="mtag">Gestão</span></div></div></div>
+<div class="mcard"><img src="https://i.ibb.co/rR4kDPSL/Imagem-do-Whats-App-de-2025-10-27-s-19-11-21-5c3f826b.jpg" alt="Natalia Monteiro"><div class="moverlay"><div class="mnicho">Fisioterapia · Gestante</div><div class="mnome">Natalia Monteiro</div><div class="mtags"><span class="mtag">Captação</span><span class="mtag">Edição</span><span class="mtag">Gestão</span></div></div></div>
+<div class="mcard"><img src="https://i.ibb.co/nqFKW19g/Imagem-do-Whats-App-de-2025-10-27-s-19-11-20-cb00776f.jpg" alt="Vivacine"><div class="moverlay"><div class="mnicho">Saúde · Vacinação</div><div class="mnome">Vivacine</div><div class="mtags"><span class="mtag">Calendário Editorial</span></div></div></div>
+<div class="mcard"><img src="https://i.ibb.co/rKwP94Xm/Imagem-do-Whats-App-de-2025-10-27-s-19-11-21-75de415c.jpg" alt="Advogo"><div class="moverlay"><div class="mnicho">Direito · Popular</div><div class="mnome">Advogo Pra Você</div><div class="mtags"><span class="mtag">Estratégia de Conteúdo</span><span class="mtag">Calendário Editorial</span></div></div></div>
+</div><div style="margin-top:60px"><div class="sl">Outros projetos</div><h2 class="st">Mais do nosso trabalho</h2><div class="port-grid"><div class="port-item"><img src="https://i.ibb.co/x8z71VSd/Imagem-do-Whats-App-de-2025-10-27-s-19-11-20-7c540f51.jpg" alt="Cândido Lima"><div class="port-overlay"><div class="port-label">Cândido Lima · Advocacia</div></div></div><div class="port-item"><img src="https://i.ibb.co/wF5cWfTj/Imagem-do-Whats-App-de-2025-10-27-s-19-11-21-546ea9dd.jpg" alt="CMRD"><div class="port-overlay"><div class="port-label">CMRD Advogados</div></div></div><div class="port-item"><img src="https://i.ibb.co/JjvXRZk4/Imagem-do-Whats-App-de-2025-10-27-s-19-11-21-849a509f.jpg" alt="Dra Márcia"><div class="port-overlay"><div class="port-label">Dra. Márcia Fonseca</div></div></div><div class="port-item"><img src="https://i.ibb.co/G3PWftNy/Imagem-do-Whats-App-de-2025-10-27-s-19-11-20-2e8733cf.jpg" alt="Rembrandt"><div class="port-overlay"><div class="port-label">Rembrandt Asfora · Advocacia</div></div></div></div></div>
 
-<section class="forw">
-  <div class="ct">
-    <div class="sl">Para quem</div>
-    <h2 class="st">Atendemos quem leva o negócio a sério</h2>
-    <div class="fw-grid">
-      <div class="fw-card"><div class="fw-icon"><svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="currentColor"/></svg></div><h3>Profissionais de Saúde</h3><p>Médicos, biomédicas, nutricionistas e odontologistas que precisam de presença digital com responsabilidade e autoridade</p></div>
-      <div class="fw-card"><div class="fw-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" stroke="currentColor"/><polyline points="9,22 9,12 15,12 15,22" stroke="currentColor"/></svg></div><h3>Negócios Locais</h3><p>Restaurantes, lavanderias, autoescolas e serviços locais que querem ser encontrados, lembrados e escolhidos</p></div>
-      <div class="fw-card"><div class="fw-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor"/></svg></div><h3>Jurídico e Financeiro</h3><p>Escritórios e advogados que querem construir uma marca forte com mais visibilidade</p></div>
-      <div class="fw-card"><div class="fw-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor"/><path d="M12 8v4l3 3" stroke="currentColor"/></svg></div><h3>Empreendedores</h3><p>Donos de negócio que querem parar de improvisar nas redes e ter uma presença que trabalha por eles</p></div>
-      <div class="fw-card"><div class="fw-icon"><svg viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" stroke="currentColor"/></svg></div><h3>Infoprodutores</h3><p>Quem vende conhecimento, cursos ou mentorias e precisa de conteúdo que conecta e converte</p></div>
-      <div class="fw-card"><div class="fw-icon"><svg viewBox="0 0 24 24"><path d="M3 3v18h18M7 16l4-4 4 4 6-6" stroke="currentColor"/></svg></div><h3>Incorporadoras e Imobiliárias</h3><p>Empresas que precisam de presença premium e conteúdo que transmite credibilidade</p></div>
-      <div class="fw-card"><div class="fw-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" stroke="currentColor"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" stroke="currentColor"/></svg></div><h3>Indústria e Serviços B2B</h3><p>Empresas que vendem para outras empresas e precisam se posicionar como referência no setor</p></div>
-      <div class="fw-card"><div class="fw-icon"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" stroke="currentColor"/></svg></div><h3>Moda e Lifestyle</h3><p>Marcas que vivem de imagem e precisam de conteúdo que vende estilo de vida, não só produto</p></div>
-    </div>
-  </div>
-</section><section class="rv" id="rv">
-  <div class="ct">
-    <div class="sl">Depoimentos</div>
-    <h2 class="st">O que nossos clientes dizem</h2>
-    <div class="rg">
-      <div class="rc"><div class="rh"><div class="ra">MC</div><div><div class="rn">Maria C.</div><div class="rs">★★★★★</div></div></div><div class="rt">"Contratar o marketing da Gabi foi a melhor escolha para a minha empresa, nossa parceria perdura há anos e não troco por nada."</div></div>
-      <div class="rc"><div class="rh"><div class="ra">TJ</div><div><div class="rn">Thais J.</div><div class="rs">★★★★★</div></div></div><div class="rt">"Não sei como essa empresa viveu tanto tempo sem todo esse suporte incrível que recebemos da Gabi e de toda sua equipe."</div></div>
-      <div class="rc"><div class="rh"><div class="ra">JM</div><div><div class="rn">Jéssica M.</div><div class="rs">★★★★★</div></div></div><div class="rt">"Demorei pra entender o quão importante é ter uma profissional para gerenciar as redes sociais do meu negócio, hoje só agradeço a Deus por ter colocado a Gabi na minha vida."</div></div>
-      <div class="rc"><div class="rh"><div class="ra">RS</div><div><div class="rn">Renata S.</div><div class="rs">★★★★★</div></div></div><div class="rt">"Trabalhar com a Nolasco Agência transformou a forma como meus pacientes me enxergam. Hoje tenho uma presença digital que reflete de verdade quem eu sou como profissional."</div></div>
-      <div class="rc"><div class="rh"><div class="ra">CF</div><div><div class="rn">Carolina F.</div><div class="rs">★★★★★</div></div></div><div class="rt">"Desde que a Gabi assumiu as redes do meu negócio, o conteúdo conecta de verdade com os meus clientes. O crescimento foi consistente e orgânico."</div></div>
-      <div class="rc"><div class="rh"><div class="ra">LP</div><div><div class="rn">Letícia P.</div><div class="rs">★★★★★</div></div></div><div class="rt">"A Nolasco Agência entendeu a linguagem da nossa marca logo de cara. Conteúdo estratégico, pontual e que realmente funciona."</div></div>
-    </div>
-  </div>
-</section>
+<div style="margin-top:60px"><div class="sl">Projetos em parceria</div><h2 class="st">Colaboração com Agências</h2><div class="agencia-grid"><div class="port-item"><img src="https://i.imgur.com/KdUTB4S.jpeg" alt="P1"><div class="port-overlay"><div class="port-label">Branding & Identidade Visual</div></div></div><div class="port-item"><img src="https://i.imgur.com/XM1dBQL.jpeg" alt="P2"><div class="port-overlay"><div class="port-label">Estratégia de Conteúdo</div></div></div><div class="port-item"><img src="https://i.imgur.com/j6xDSIU.jpeg" alt="P3"><div class="port-overlay"><div class="port-label">Conteúdo Educativo</div></div></div><div class="port-item"><img src="https://i.imgur.com/WHP4hji.jpeg" alt="P4"><div class="port-overlay"><div class="port-label">Posicionamento Digital</div></div></div><div class="port-item"><img src="https://i.imgur.com/LSVWcZ9.jpeg" alt="P5"><div class="port-overlay"><div class="port-label">Design & Criatividade</div></div></div></div><div class="agencia-note">💼 Alguns projetos apresentados nesta seção foram desenvolvidos em colaboração com agências, onde atuei especificamente em copywriting, roteiros e estratégia de conteúdo.</div></div>
 
-<section class="res">
-  <div class="ct">
-    <div class="sl">Números reais</div>
-    <h2 class="st">Resultados reais dos nossos clientes</h2>
-    <div class="resg">
-      <div class="mc"><span class="mn">+30%</span><span class="mt">em vendas</span><div class="md">O que já entregamos e comprovamos com case real</div></div>
-      <div class="mc"><span class="mn">+40</span><span class="mt">clientes atendidos</span><div class="md">De saúde a gastronomia, de advocacia a imóveis, cada nicho com sua própria estratégia</div></div>
-      <div class="mc"><span class="mn">5</span><span class="mt">anos de experiência</span><div class="md">Cuidando de marcas de verdade, com consistência e sem fórmula pronta</div></div>
-    </div>
-  </div>
-</section><section class="cn" id="cn">
-  <div class="ct">
-    <div class="sl" style="color:rgba(255,255,255,.5)">Vamos conversar</div>
-    <h2 class="st">Quer saber mais como funciona e receber um plano estratégico e exclusivo para a sua empresa?</h2>
-    <p>Preencha aqui ou entre em contato com a Gabi</p>
-    <div class="cf">
-      <div class="fg"><label>Nome</label><input type="text" placeholder="Seu nome completo"></div>
-      <div class="fg"><label>WhatsApp</label><input type="tel" placeholder="(11) 99999-9999"></div>
-      <button class="sbtn">Enviar</button>
-      <div class="wd"><span>ou</span></div>
-      <a href="https://wa.me/5511934445511?text=Ol%C3%A1%20Gabrielle!%20Vi%20sua%20landing%20page%20e%20gostaria%20de%20saber%20mais%20sobre%20como%20a%20Nolasco%20Ag%C3%AAncia%20pode%20ajudar%20minha%20empresa." class="wbtn" target="_blank">💬 Fale com a Gabi</a>
-    </div>
-  </div>
-</section>
+</div></section>
 
-<footer>
-  <div class="ct"><p>© 2026 Nolasco Agência · Contando histórias que conectam</p></div>
-</footer>
+<section class="ab" id="ab"><div class="ct"><div class="sl">Quem somos</div><h2 class="manifesto-titulo">Conteúdo com propósito, <span>posicionamento com resultado</span></h2><p class="manifesto-texto">5 anos cuidando de marcas de verdade, em nichos que exigem cuidado, saúde, gastronomia, construção civil, advocacia, educação e muito mais. Cada segmento tem sua própria linguagem, e a gente não usa a mesma fórmula pra todo mundo.</p><div class="manifesto-lista"><div class="manifesto-item"><div class="manifesto-dot"></div><p>A gente entende o seu nicho antes de postar qualquer coisa</p></div><div class="manifesto-item"><div class="manifesto-dot"></div><p>Construímos presença que gera confiança, não só curtida</p></div><div class="manifesto-item"><div class="manifesto-dot"></div><p>Trazemos gente nova pro seu perfil, com intenção</p></div><div class="manifesto-item"><div class="manifesto-dot"></div><p>Cada conteúdo nasce de estratégia, não de desespero</p></div><div class="manifesto-item" style="grid-column:span 2"><div class="manifesto-dot"></div><p>Você tem acompanhamento constante, não silêncio até o próximo relatório</p></div></div></div></section>
 
+<section class="forw"><div class="ct"><div class="sl">Para quem</div><h2 class="st">Atendemos quem leva o negócio a sério</h2><div class="fw-grid"><div class="fw-card"><div class="fw-icon"><svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="currentColor"/></svg></div><h3>Profissionais de Saúde</h3><p>Médicos, biomédicas, nutricionistas e odontologistas que precisam de presença digital com responsabilidade e autoridade</p></div><div class="fw-card"><div class="fw-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" stroke="currentColor"/><polyline points="9,22 9,12 15,12 15,22" stroke="currentColor"/></svg></div><h3>Negócios Locais</h3><p>Restaurantes, lavanderias, autoescolas e serviços locais que querem ser encontrados, lembrados e escolhidos</p></div><div class="fw-card"><div class="fw-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor"/></svg></div><h3>Jurídico e Financeiro</h3><p>Escritórios e advogados que querem construir uma marca forte com mais visibilidade</p></div><div class="fw-card"><div class="fw-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor"/><path d="M12 8v4l3 3" stroke="currentColor"/></svg></div><h3>Empreendedores</h3><p>Donos de negócio que querem parar de improvisar nas redes e ter uma presença que trabalha por eles</p></div><div class="fw-card"><div class="fw-icon"><svg viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" stroke="currentColor"/></svg></div><h3>Infoprodutores</h3><p>Quem vende conhecimento, cursos ou mentorias e precisa de conteúdo que conecta e converte</p></div><div class="fw-card"><div class="fw-icon"><svg viewBox="0 0 24 24"><path d="M3 3v18h18M7 16l4-4 4 4 6-6" stroke="currentColor"/></svg></div><h3>Incorporadoras e Imobiliárias</h3><p>Empresas que precisam de presença premium e conteúdo que transmite credibilidade</p></div><div class="fw-card"><div class="fw-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" stroke="currentColor"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" stroke="currentColor"/></svg></div><h3>Indústria e Serviços B2B</h3><p>Empresas que vendem para outras empresas e precisam se posicionar como referência no setor</p></div><div class="fw-card"><div class="fw-icon"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" stroke="currentColor"/></svg></div><h3>Moda e Lifestyle</h3><p>Marcas que vivem de imagem e precisam de conteúdo que vende estilo de vida, não só produto</p></div></div></div></section>
+
+<section class="rv" id="rv"><div class="ct"><div class="sl">Depoimentos</div><h2 class="st">O que nossos clientes dizem</h2><div class="rg"><div class="rc"><div class="rh"><div class="ra">MC</div><div><div class="rn">Maria C.</div><div class="rs">★★★★★</div></div></div><div class="rt">"Contratar o marketing da Gabi foi a melhor escolha para a minha empresa, nossa parceria perdura há anos e não troco por nada."</div></div><div class="rc"><div class="rh"><div class="ra">TJ</div><div><div class="rn">Thais J.</div><div class="rs">★★★★★</div></div></div><div class="rt">"Não sei como essa empresa viveu tanto tempo sem todo esse suporte incrível que recebemos da Gabi e de toda sua equipe."</div></div><div class="rc"><div class="rh"><div class="ra">JM</div><div><div class="rn">Jéssica M.</div><div class="rs">★★★★★</div></div></div><div class="rt">"Demorei pra entender o quão importante é ter uma profissional para gerenciar as redes sociais do meu negócio, hoje só agradeço a Deus por ter colocado a Gabi na minha vida."</div></div><div class="rc"><div class="rh"><div class="ra">RS</div><div><div class="rn">Renata S.</div><div class="rs">★★★★★</div></div></div><div class="rt">"Trabalhar com a Nolasco Agência transformou a forma como meus pacientes me enxergam. Hoje tenho uma presença digital que reflete de verdade quem eu sou como profissional."</div></div><div class="rc"><div class="rh"><div class="ra">CF</div><div><div class="rn">Carolina F.</div><div class="rs">★★★★★</div></div></div><div class="rt">"Desde que a Gabi assumiu as redes do meu negócio, o conteúdo conecta de verdade com os meus clientes. O crescimento foi consistente e orgânico."</div></div><div class="rc"><div class="rh"><div class="ra">LP</div><div><div class="rn">Letícia P.</div><div class="rs">★★★★★</div></div></div><div class="rt">"A Nolasco Agência entendeu a linguagem da nossa marca logo de cara. Conteúdo estratégico, pontual e que realmente funciona."</div></div></div></div></section>
+
+<section class="res"><div class="ct"><div class="sl">Números reais</div><h2 class="st">Resultados reais dos nossos clientes</h2><div class="resg"><div class="mc"><span class="mn">+30%</span><span class="mt">em vendas</span><div class="md">O que já entregamos e comprovamos com case real</div></div><div class="mc"><span class="mn">+40</span><span class="mt">clientes atendidos</span><div class="md">De saúde a gastronomia, de advocacia a imóveis, cada nicho com sua própria estratégia</div></div><div class="mc"><span class="mn">5</span><span class="mt">anos de experiência</span><div class="md">Cuidando de marcas de verdade, com consistência e sem fórmula pronta</div></div></div></div></section>
+
+<section class="cn" id="cn"><div class="ct"><div class="sl" style="color:rgba(255,255,255,.5)">Vamos conversar</div><h2 class="st">Quer saber mais como funciona e receber um plano estratégico e exclusivo para a sua empresa?</h2><p>Preencha aqui ou entre em contato com a Gabi</p><div class="cf"><div class="fg"><label>Nome</label><input type="text" placeholder="Seu nome completo"></div><div class="fg"><label>WhatsApp</label><input type="tel" placeholder="(11) 99999-9999"></div><button class="sbtn">Enviar</button><div class="wd"><span>ou</span></div><a href="https://wa.me/5511934445511?text=Ol%C3%A1%20Gabrielle!%20Vi%20sua%20landing%20page%20e%20gostaria%20de%20saber%20mais%20sobre%20como%20a%20Nolasco%20Ag%C3%AAncia%20pode%20ajudar%20minha%20empresa." class="wbtn" target="_blank">💬 Fale com a Gabi</a></div></div></section>
+
+<footer><div class="ct"><p>© 2026 Nolasco Agência · Contando histórias que conectam</p></div></footer>
 <script>
 document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',function(e){e.preventDefault();const t=document.querySelector(this.getAttribute('href'));if(t)t.scrollIntoView({behavior:'smooth'})})});
 window.addEventListener('scroll',()=>{document.querySelector('header').style.boxShadow=window.scrollY>50?'0 2px 20px rgba(0,0,0,0.08)':'none'});
