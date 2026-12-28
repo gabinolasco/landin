@@ -1,172 +1,579 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nolasco Agência</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&family=Yellowtail&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-:root{--t:#A0755E;--m:#8B6F47;--w:#6B4E3D;--d:#3D2914;--c:#2C1810;--b:#F0EBE5;--s:#D4C4B0}
-body{font-family:'Nunito Sans',sans-serif;color:var(--d);background:var(--b)}
-h1,h2,h3{font-family:'Inter',sans-serif;font-weight:800;letter-spacing:-0.5px}
-.ct{max-width:1100px;margin:0 auto;padding:0 24px}
-header{background:rgba(240,235,229,.97);padding:16px 0;border-bottom:.5px solid var(--s);position:sticky;top:0;z-index:100}
-nav{display:flex;justify-content:space-between;align-items:center}
-.logo{font-family:'Inter',sans-serif;font-size:1.2rem;font-weight:800;color:var(--t);text-decoration:none}
-.nl{display:flex;list-style:none;gap:24px}
-.nl a{text-decoration:none;color:var(--d);font-size:.9rem;font-weight:600}
-.nl a:hover{color:var(--t)}
-.hero{background:linear-gradient(135deg,var(--t) 0%,var(--c) 100%);padding:90px 0 70px;text-align:center}
-.hero-tag{font-size:.7rem;color:rgba(255,255,255,.6);letter-spacing:3px;text-transform:uppercase;margin-bottom:14px}
-.hero h1{font-size:2.8rem;color:white;line-height:1.15;margin-bottom:16px;max-width:650px;margin-left:auto;margin-right:auto}
-.hero h1 span{color:var(--s)}
-.hero-sub{font-size:1.1rem;color:rgba(255,255,255,.9);margin-bottom:8px;font-weight:600}
-.hero p{font-size:.95rem;color:rgba(255,255,255,.7);max-width:580px;margin:0 auto 36px;line-height:1.7}
-.hbtn{display:inline-block;background:white;color:var(--d);font-family:'Inter',sans-serif;font-weight:700;font-size:.95rem;padding:14px 32px;border-radius:50px;text-decoration:none;transition:transform .3s}
-.hbtn:hover{transform:translateY(-3px)}
-.ps{background:white;padding:20px 0;border-bottom:.5px solid var(--s)}
-.pi{display:flex;align-items:center;gap:16px}
-.pp{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid var(--s);flex-shrink:0}
-.pn{font-family:'Inter',sans-serif;font-size:1rem;font-weight:800;color:var(--d)}
-.pb{display:flex;gap:8px;flex-wrap:wrap;margin-left:auto}
-.bdg{background:var(--b);border:.5px solid var(--s);color:var(--w);font-size:.75rem;font-weight:600;padding:4px 12px;border-radius:20px}
-section{padding:80px 0}
-.sl{font-size:.7rem;color:var(--t);letter-spacing:2px;text-transform:uppercase;font-weight:700;margin-bottom:10px}
-.st{font-size:2.2rem;color:var(--d);margin-bottom:48px;max-width:600px;line-height:1.2}
-.sv{background:var(--b)}
-.sg{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.sc{color:white;padding:24px 20px;border-radius:16px;transition:transform .3s}
-.sc:hover{transform:translateY(-6px)}
-.sc:nth-child(1){background:var(--t)}.sc:nth-child(2){background:var(--m)}.sc:nth-child(3){background:var(--w)}.sc:nth-child(4){background:var(--m)}.sc:nth-child(5){background:var(--t)}.sc:nth-child(6){background:var(--w)}.sc:nth-child(7){background:var(--m)}.sc:nth-child(8){background:var(--t)}
-.sc svg{width:32px;height:32px;fill:none;stroke:rgba(255,255,255,.9);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;margin-bottom:12px;display:block}
-.sn{font-family:'Inter',sans-serif;font-size:.72rem;font-weight:800;letter-spacing:1px;margin-bottom:6px}
-.sd{font-size:.82rem;opacity:.9;line-height:1.5}
-.cases{background:white}
-.case-featured{border-radius:16px;overflow:hidden;border:.5px solid var(--s);margin-bottom:48px}
-.case-featured-inner{display:grid;grid-template-columns:1fr 1fr}
-.case-featured-img{min-height:320px;overflow:hidden}
-.case-featured-img img{width:100%;height:100%;object-fit:cover}
-.case-info{padding:28px;background:var(--b)}
-.case-tag{font-size:.7rem;color:var(--t);letter-spacing:2px;text-transform:uppercase;font-weight:700;margin-bottom:8px}
-.case-title{font-size:1.4rem;font-weight:800;color:var(--d);margin-bottom:6px}
-.case-sub{font-size:.85rem;color:var(--w);margin-bottom:16px}
-.case-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
-.case-tag-item{background:white;border:.5px solid var(--s);color:var(--w);font-size:.72rem;padding:3px 10px;border-radius:20px}
-.case-metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
-.metric-box{background:white;border-radius:10px;padding:12px;text-align:center;border:.5px solid var(--s)}
-.metric-val{font-family:'Inter',sans-serif;font-size:1.3rem;font-weight:800;color:var(--t);display:block}
-.metric-lbl{font-size:.7rem;color:var(--w);margin-top:2px}
-.masonry{columns:3;column-gap:14px}
-.mcard{break-inside:avoid;margin-bottom:14px;border-radius:16px;overflow:hidden;position:relative;cursor:pointer}
-.mcard img{width:100%;display:block;transition:transform .4s}
-.mcard:hover img{transform:scale(1.04)}
-.moverlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(44,24,16,.88) 0%,transparent 55%);opacity:0;transition:opacity .3s;display:flex;flex-direction:column;justify-content:flex-end;padding:20px}
-.mcard:hover .moverlay{opacity:1}
-.mnicho{font-size:.65rem;color:rgba(255,255,255,.7);letter-spacing:2px;text-transform:uppercase;font-weight:700;margin-bottom:4px}
-.mnome{font-family:'Inter',sans-serif;font-size:1rem;font-weight:800;color:white;margin-bottom:8px}
-.mtags{display:flex;flex-wrap:wrap;gap:4px}
-.mtag{background:rgba(255,255,255,.15);color:rgba(255,255,255,.9);font-size:.65rem;padding:2px 8px;border-radius:20px}
-.port-item{border-radius:12px;overflow:hidden;aspect-ratio:1;position:relative}
-.port-item img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .3s}
-.port-item:hover img{transform:scale(1.05)}
-.port-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(44,24,16,.8) 0%,transparent 60%);opacity:0;transition:opacity .3s;display:flex;align-items:flex-end;padding:14px}
-.port-item:hover .port-overlay{opacity:1}
-.port-label{color:white;font-size:.8rem;font-weight:700}
-.port-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
-.agencia-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
-.agencia-note{background:var(--b);border-radius:12px;padding:16px 20px;margin-top:20px;border-left:3px solid var(--s);font-size:.82rem;color:var(--w);line-height:1.5}
-.ab{background:var(--d);padding:80px 0;text-align:center}
-.ab .sl{color:var(--s)}
-.manifesto-titulo{font-size:2.4rem;color:white;line-height:1.2;margin-bottom:32px;max-width:700px;margin-left:auto;margin-right:auto}
-.manifesto-titulo span{color:var(--s)}
-.manifesto-texto{font-size:1.05rem;color:rgba(255,255,255,.75);max-width:620px;margin:0 auto 48px;line-height:1.9}
-.manifesto-lista{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:720px;margin:0 auto}
-.manifesto-item{background:rgba(255,255,255,.06);border:.5px solid rgba(255,255,255,.1);border-radius:14px;padding:20px 24px;text-align:left;display:flex;align-items:flex-start;gap:12px}
-.manifesto-dot{width:8px;height:8px;border-radius:50%;background:var(--t);flex-shrink:0;margin-top:6px}
-.manifesto-item p{font-size:.9rem;color:rgba(255,255,255,.85);line-height:1.5;font-weight:600}
-.forw{background:white}
-.fw-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.fw-card{background:var(--b);border:.5px solid var(--s);border-radius:16px;padding:24px 16px;text-align:center;transition:all .3s}
-.fw-card:hover{border-color:var(--t);transform:translateY(-4px)}
-.fw-icon{width:44px;height:44px;background:white;border-radius:12px;margin:0 auto 14px;display:flex;align-items:center;justify-content:center}
-.fw-icon svg{width:22px;height:22px;fill:none;stroke:var(--t);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
-.fw-card h3{font-size:.9rem;font-weight:800;color:var(--d);margin-bottom:8px}
-.fw-card p{font-size:.78rem;color:var(--w);line-height:1.5}
-.rv{background:var(--b)}
-.rg{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.rc{background:white;border-radius:16px;padding:24px;border-left:4px solid var(--t)}
-.rh{display:flex;align-items:center;gap:10px;margin-bottom:14px}
-.ra{width:40px;height:40px;border-radius:50%;background:var(--t);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:.8rem;flex-shrink:0}
-.rn{font-weight:700;font-size:.9rem;color:var(--d)}
-.rs{color:#FFB400;font-size:.8rem}
-.rt{font-style:italic;font-size:.88rem;color:var(--w);line-height:1.6}
-.res{background:linear-gradient(135deg,var(--m) 0%,var(--w) 100%);color:white;padding:80px 0}
-.res .sl{color:rgba(255,255,255,.6)}
-.res .st{color:white}
-.resg{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.mc{background:rgba(255,255,255,.1);border-radius:16px;padding:40px 28px;text-align:center}
-.mn{font-family:'Inter',sans-serif;font-size:3.5rem;font-weight:800;color:white;display:block;margin-bottom:4px;line-height:1}
-.mt{font-weight:700;font-size:.85rem;color:rgba(255,255,255,.6);text-transform:uppercase;letter-spacing:1px;margin-bottom:16px;display:block}
-.md{font-size:.9rem;color:rgba(255,255,255,.85);line-height:1.6}
-.cn{background:var(--c);color:white;text-align:center;padding:80px 0}
-.cn .st{color:white;margin-left:auto;margin-right:auto}
-.cn p{color:rgba(255,255,255,.7);margin-bottom:40px;font-size:.95rem}
-.cf{max-width:480px;margin:0 auto}
-.fg{margin-bottom:16px;text-align:left}
-.fg label{display:block;font-size:.82rem;font-weight:600;color:rgba(255,255,255,.6);margin-bottom:6px}
-.fg input{width:100%;padding:14px 16px;background:rgba(255,255,255,.08);border:.5px solid rgba(255,255,255,.15);border-radius:10px;font-size:.95rem;color:white;font-family:'Nunito Sans',sans-serif}
-.fg input::placeholder{color:rgba(255,255,255,.3)}
-.sbtn{width:100%;padding:16px;background:var(--t);color:white;border:none;border-radius:10px;font-family:'Inter',sans-serif;font-weight:700;font-size:1rem;cursor:pointer;margin-bottom:20px}
-.wd{display:flex;align-items:center;gap:10px;margin-bottom:20px}
-.wd::before,.wd::after{content:'';flex:1;height:.5px;background:rgba(255,255,255,.15)}
-.wd span{font-size:.75rem;color:rgba(255,255,255,.4)}
-.wbtn{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;background:#25D366;color:white;text-decoration:none;border-radius:50px;font-family:'Inter',sans-serif;font-weight:700;font-size:.95rem}
-footer{background:var(--b);padding:28px 0;border-top:.5px solid var(--s);text-align:center}
-footer p{font-size:.85rem;color:var(--w)}
-@media(max-width:768px){.nl{display:none}.hero h1{font-size:2rem}.sg{grid-template-columns:1fr 1fr}.case-featured-inner{grid-template-columns:1fr}.masonry{columns:2}.fw-grid{grid-template-columns:1fr 1fr}.rg,.resg{grid-template-columns:1fr}.pb{display:none}.port-grid{grid-template-columns:1fr 1fr}.agencia-grid{grid-template-columns:1fr 1fr}.manifesto-lista{grid-template-columns:1fr}.manifesto-titulo{font-size:1.8rem}}
+:root{--bg:#F0EBE5;--card:#F8F4EF;--line:#D4C4B0;--ink:#2C1810;--text:#3D2914;--muted:#6B4E3D;--accent:#A0755E;--mid:#8B6F47;--serif:'Manrope',system-ui,sans-serif;--sans:'Inter',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:15px;line-height:1.55}
+.wrap{max-width:935px;margin:0 auto;padding:0 16px}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:800;letter-spacing:-.02em;color:var(--ink);line-height:1.02;text-wrap:balance}
+em{font-family:'Yellowtail',cursive;font-style:normal;font-weight:400;color:var(--accent);font-size:1.3em;line-height:1;letter-spacing:0}
+.btn{display:inline-block;padding:12px 18px;background:var(--ink);color:var(--bg);text-decoration:none;font-size:14px;font-weight:600;border:0;cursor:pointer;font-family:var(--sans);text-align:center;border-radius:8px}
+.btn.o{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* profile header */
+.prof{display:grid;grid-template-columns:150px 1fr;gap:20px 32px;align-items:center;text-align:left;padding:40px 0 24px;border-bottom:1px solid var(--line)}
+.av{width:150px;height:150px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-family:var(--serif);font-size:56px;border:3px solid var(--line)}
+.uname{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:flex-start;margin-bottom:4px}
+.handle{font-size:15px;color:var(--ink);margin-bottom:14px}
+.uname b{font-size:22px;font-weight:600;color:var(--ink)}
+.stats{display:flex;justify-content:center;gap:28px;margin-bottom:16px;font-size:15px}
+.stats b{font-weight:700;color:var(--ink)}
+.bio b{display:block;color:var(--ink);font-size:15px}
+.bio{font-size:15px;color:var(--text);margin:0;max-width:460px;line-height:1.5}
+.acts{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.wa-ic{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--ink);color:var(--bg);text-decoration:none}
+.wa-ic:hover{background:var(--accent)}
+.uname .wa-ic{display:none}
+.bio-wa{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--ink);color:var(--bg);text-decoration:none;margin-top:14px}
+.bio-wa:hover{background:var(--accent)}
+.bio .ln::before{content:"\2726";color:var(--accent);margin-right:8px}
+@media(max-width:640px){.prof{grid-template-columns:96px 1fr;gap:16px 18px}.av{width:96px;height:96px;font-size:36px}.stats{gap:16px;font-size:13px}}
+
+/* highlights */
+.hl{display:flex;gap:22px;overflow-x:auto;padding:24px 0;border-bottom:1px solid var(--line);scrollbar-width:none}
+.hl a{flex:0 0 auto;text-align:center;text-decoration:none;font-size:12px;color:var(--ink);width:76px}
+.hl span{display:block;width:70px;height:70px;border-radius:50%;margin:0 auto 6px;background:linear-gradient(135deg,var(--accent),var(--ink));padding:3px}
+.hl span i{display:block;width:100%;height:100%;border-radius:50%;background:var(--bg);border:3px solid var(--bg);font-style:normal;display:grid;place-items:center;font-family:var(--sans);font-size:12px;font-weight:600;white-space:nowrap;color:var(--ink)}
+
+/* posts grid */
+.tabs{display:flex;justify-content:center;gap:40px;border-bottom:1px solid var(--line);font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted)}
+.tabs span{padding:14px 0;border-top:1px solid transparent;margin-top:-1px}
+.tabs span.on{color:var(--ink);border-top-color:var(--ink)}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin:4px 0 0}
+.post{aspect-ratio:1;position:relative;cursor:pointer;border:0;padding:0;text-align:left;background:var(--accent);color:var(--bg);overflow:hidden;font-family:var(--sans)}
+.post .in{position:absolute;inset:0;padding:14px;display:flex;flex-direction:column;justify-content:space-between}
+.post .t{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(20px,3.6vw,34px);line-height:1;hyphens:auto}
+.post .s{font-size:11px;opacity:.85}
+.post.k{background:var(--ink)}
+.post.a{background:#C9A58C;color:var(--ink)}
+.post.c{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.post.c .s{color:var(--muted)}
+.post.g{background:linear-gradient(160deg,var(--line),var(--accent));color:var(--ink)}
+.post.g .s{color:var(--ink)}
+.post:hover{filter:brightness(1.06)}
+@media(max-width:640px){.post .t{font-size:20px}}
+
+/* dialog */
+dialog{border:1px solid var(--line);background:var(--card);color:var(--text);padding:28px;max-width:440px;width:calc(100% - 32px);border-radius:14px;max-height:85vh;overflow:auto}
+dialog::backdrop{background:rgba(44,24,16,.5)}
+dialog h3{font-size:34px;margin-bottom:10px}
+dialog p{margin-bottom:18px}
+.x{position:absolute;top:12px;right:14px;background:none;border:0;font-size:22px;cursor:pointer;color:var(--ink)}
+
+/* sections */
+.sec{padding:56px 0;border-top:1px solid var(--line)}
+.sec h2{font-size:44px;margin-bottom:10px}
+.sec .k{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:8px}
+.sec .lead{color:var(--muted);margin-bottom:28px;max-width:560px}
+.pk{display:grid;gap:12px}
+@media(min-width:720px){.pk{grid-template-columns:1fr 1fr}}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+.pc h3{font-size:30px;margin-bottom:4px}
+.pc .f{color:var(--muted);font-size:14px;margin-bottom:12px}
+.pc ul{list-style:none;display:grid;gap:4px;margin-bottom:14px;font-size:14px}
+.pc li::before{content:"· ";color:var(--accent)}
+.pc .pr{font-family:var(--serif);font-size:24px;color:var(--ink);margin-bottom:12px}
+.pc .pr small{font-family:var(--sans);font-size:12px;color:var(--muted)}
+.extra{margin-top:18px;font-size:14px;color:var(--muted)}
+.quiz{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;max-width:640px}
+.fl{display:block;font-weight:700;color:var(--ink);font-size:14px;margin:18px 0 0}
+.fl:first-child{margin-top:0}
+.fl span{color:var(--accent)}
+.fi{display:block;width:100%;margin-top:8px;padding:13px 16px;border:1px solid var(--line);border-radius:999px;background:#FDFBF8;font:400 15px var(--sans);color:var(--text)}
+textarea.fi{border-radius:14px;resize:vertical;min-height:110px}
+.fbtn{width:100%;margin-top:22px;border:0;padding:16px;font-size:15px;cursor:pointer}
+.prog{display:flex;gap:6px;margin-bottom:22px}
+.prog span{flex:1;height:3px;background:var(--line);border-radius:2px}
+.prog span.on{background:var(--ink)}
+.qt{font-family:var(--serif);font-size:30px;color:var(--ink);line-height:1.05;margin-bottom:16px}
+.qo{display:grid;gap:8px}
+.qb{font-family:var(--sans);font-size:15px;text-align:left;padding:13px 15px;background:var(--bg);border:1px solid var(--line);border-radius:10px;color:var(--text);cursor:pointer}
+.qb:hover{border-color:var(--ink)}
+.qbk{margin-top:14px;background:none;border:0;color:var(--accent);text-decoration:underline;cursor:pointer;font-family:var(--sans);font-size:13px}
+.res[hidden]{display:none}
+.res h3{font-size:40px;margin:4px 0 8px}
+.res p{color:var(--muted);margin-bottom:16px}
+.steps{display:grid;gap:12px}
+@media(min-width:720px){.steps{grid-template-columns:repeat(2,1fr)}}
+.st{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.st b{font-family:var(--serif);font-weight:400;font-size:34px;color:var(--accent);display:block;line-height:1;margin-bottom:6px}
+.st h3{font-size:26px;margin-bottom:4px}
+.st p{color:var(--muted);font-size:14px}
+.st.hi{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.st.hi h3,.st.hi b{color:var(--bg)}
+.st.hi b{color:var(--line)}
+.st.hi p{color:var(--line)}
+.tl{position:relative;display:grid;gap:26px;max-width:620px;padding-left:6px}
+.tl::before{content:"";position:absolute;left:29px;top:24px;bottom:24px;width:1px;background:var(--line)}
+.tl-item{position:relative;display:grid;grid-template-columns:52px 1fr;gap:18px;align-items:start}
+.tl-n{position:relative;z-index:1;width:48px;height:48px;border-radius:50%;background:var(--bg);border:1px solid var(--accent);display:grid;place-items:center;font-family:var(--serif);font-weight:800;color:var(--accent);font-size:16px}
+.tl-item:last-child .tl-n{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tl-item h3{font-size:26px;margin:6px 0 4px}
+.tl-item p{color:var(--muted);font-size:15px}
+.tst{display:grid;gap:12px}
+@media(min-width:720px){.tst{grid-template-columns:1fr 1fr}}
+.tc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.tc p{font-family:var(--serif);font-size:20px;line-height:1.25;color:var(--ink);margin-bottom:8px}
+.tc span{font-size:13px;color:var(--muted)}
+.foot{border-top:1px solid var(--line);padding:48px 0 64px;text-align:center}
+.foot h2{font-size:48px;margin-bottom:8px}
+.foot p{color:var(--muted);margin-bottom:20px}
+.prints{display:grid;gap:12px;grid-template-columns:1fr;margin:20px 0 0;max-width:560px}
+.pr-ph{aspect-ratio:9/16;background:var(--card);border:1px dashed var(--accent);border-radius:12px;display:grid;place-items:center;color:var(--muted);font-size:13px;text-align:center;padding:12px}
+#stv{padding:0;border:0;background:var(--ink);width:min(400px,100vw);height:auto;max-width:100vw;max-height:100vh;border-radius:14px;overflow:hidden}
+#stv::backdrop{background:rgba(44,24,16,.8)}
+#sv-body{width:100%;height:100%;display:grid;place-items:center;color:var(--bg)}
+#sv-body img,#sv-body video{max-width:100%;max-height:100%;object-fit:contain}
+.sv-nav{position:absolute;top:0;bottom:0;width:40%;background:none;border:0;cursor:pointer;z-index:5;outline:none}
+#sv-prev{left:0}
+#sv-next{right:0}
+#sv-close{z-index:7;color:var(--bg)}
+#sv-bar{position:absolute;top:10px;left:10px;right:44px;display:flex;gap:4px;z-index:3}
+#sv-bar i{flex:1;height:3px;background:rgba(240,235,229,.35);border-radius:2px;overflow:hidden}
+#sv-bar b{display:block;height:100%;width:0;background:var(--bg)}
+@keyframes svfill{from{width:0}to{width:100%}}
+.ring{width:150px;height:150px;border-radius:50%;padding:4px;background:linear-gradient(135deg,var(--accent),var(--ink));display:grid;place-items:center;flex:0 0 auto}
+.ring .av{width:142px;height:142px;border:3px solid var(--bg)}
+@media(max-width:640px){.ring{width:96px;height:96px}.ring .av{width:88px;height:88px}}
+.sv-wrap{position:relative;width:min(400px,100vw,calc(92vh*0.5625));aspect-ratio:9/16;container-type:inline-size}
+.sv-title{position:absolute;left:8%;right:10%;top:9%;color:#fff;font-family:var(--serif);font-size:8.2cqw;line-height:1.05;text-shadow:0 2px 14px rgba(0,0,0,.45);z-index:2;pointer-events:none}
+.sv-cover{position:absolute;left:0;right:0;padding:0 6%;display:flex;flex-direction:column;justify-content:center;background:rgba(44,24,16,.96);color:var(--bg);font-family:var(--serif);font-size:7.6cqw;line-height:1.1;z-index:2;pointer-events:none}
+.sv-wrap img,.sv-wrap video{width:100%;height:100%;object-fit:contain;display:block}
+.sv-link{position:absolute;left:62%;top:78%;width:28%;height:4.5%;border-radius:20px;z-index:6}
+.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 6px}
+.case{margin:0}
+.case img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;display:block;border-radius:8px;background:var(--card);cursor:pointer}
+.case h3{font-size:13px;margin:6px 0 0;line-height:1.2}
+.case p{color:var(--muted);font-size:14px}
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px}
+.pitem{border-radius:12px;overflow:hidden;aspect-ratio:1;position:relative;background:var(--card)}
+.pitem img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .3s}
+.pitem:hover img{transform:scale(1.05)}
+.pov{position:absolute;inset:0;background:linear-gradient(to top,rgba(44,24,16,.8) 0%,transparent 60%);opacity:0;transition:opacity .3s;display:flex;align-items:flex-end;padding:14px}
+.pitem:hover .pov{opacity:1}
+.plab{color:#fff;font-size:.8rem;font-weight:700}
+#imgdlg{padding:12px;border:0;background:var(--ink);max-width:min(480px,calc(100vw - 24px));width:auto;border-radius:14px;max-height:95vh;overflow:auto}
+#imgdlg::backdrop{background:rgba(44,24,16,.8)}
+.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 16px;scrollbar-width:thin}
+.strip figure{flex:0 0 78%;max-width:300px;margin:0;scroll-snap-align:start;position:relative}
+@media(min-width:720px){.strip figure{flex-basis:300px}}
+.strip img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line);background:var(--card);cursor:pointer}
+.strip .tag{position:absolute;top:10px;left:10px;background:var(--ink);color:var(--bg);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:6px;pointer-events:none}
+.strip img{border:0;box-shadow:0 10px 24px rgba(44,24,16,.18)}
+.dep-k{color:var(--ink);letter-spacing:.3em;font-size:12px;font-weight:700}
+.strip-hint{margin-top:14px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+.pq-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 26px 26px;box-shadow:0 10px 30px rgba(44,24,16,.08);max-width:640px}
+.pq-row{display:grid;grid-template-columns:52px 1fr;gap:10px;padding:18px 0;border-top:1px solid var(--line)}
+.pq-n{font-family:'Instrument Serif',Georgia,serif;font-size:26px;line-height:1;color:var(--accent)}
+.pq-t{font-family:var(--sans);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);font-weight:700;margin:2px 0 6px}
+.pq-row p{font-size:13px;color:var(--muted);line-height:1.5}
+.pq-foot{margin-top:18px;padding-top:18px;border-top:1px solid var(--line);font-family:'Instrument Serif',Georgia,serif;font-size:22px;line-height:1.2;color:var(--ink)}
 </style>
 </head>
 <body>
-<header><nav class="ct"><a href="#" class="logo">Nolasco Agência</a><ul class="nl"><li><a href="#sv">Serviços</a></li><li><a href="#cases">Cases</a></li><li><a href="#ab">Sobre</a></li><li><a href="#rv">Clientes</a></li><li><a href="#cn">Contato</a></li></ul></nav></header>
-<div class="hero"><div class="ct"><div class="hero-tag">Social Media · Marketing · Estratégia</div><h1>Estratégias de conteúdo para <span>o seu negócio crescer</span></h1><div class="hero-sub">Contando histórias que conectam 🤎</div><p>Conteúdo pensado, planejado e executado por gente que entende do seu negócio. Sem terceirizar sua marca pra quem só sabe postar bonito.</p><a href="#cn" class="hbtn">Falar com a Gabi</a></div></div>
-<div class="ps"><div class="ct"><div class="pi"><img src="https://i.imgur.com/US1zwtb.jpg" class="pp" alt="Gabrielle Nolasco"><div><div class="pn">Gabrielle Nolasco</div></div><div class="pb"><span class="bdg">+40 Clientes</span><span class="bdg">5 Anos</span><span class="bdg">Meta Certified</span></div></div></div></div><section class="sv" id="sv"><div class="ct"><div class="sl">O que fazemos</div><h2 class="st">O que a gente faz de verdade</h2><div class="sg"><div class="sc"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="m22 6-10 7L2 6"/></svg><div class="sn">SOCIAL MEDIA</div><div class="sd">Gestão completa de redes sociais para aumentar engajamento, alcance e suas vendas.</div></div><div class="sc"><svg viewBox="0 0 24 24"><path d="m15 10 4.553-2.276A1 1 0 0 1 21 8.618v6.764a1 1 0 0 1-1.447.894L15 14M5 18h8a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2Z"/></svg><div class="sn">STORYMAKER</div><div class="sd">Cobertura completa do seu evento com conteúdo pronto para você usar.</div></div><div class="sc"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg><div class="sn">CONSULTORIA</div><div class="sd">Consultoria hands on: estratégia + execução + resultados.</div></div><div class="sc"><svg viewBox="0 0 24 24"><path d="M3 3v18h18M7 16l4-4 4 4 6-6"/></svg><div class="sn">GESTÃO DE TRÁFEGO PAGO</div><div class="sd">Especialistas em Meta Ads, para quem quer resultados e não só alcance.</div></div><div class="sc"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.071 4.929a10 10 0 0 1 0 14.142M4.929 4.929a10 10 0 0 0 0 14.142"/></svg><div class="sn">IDENTIDADE VISUAL</div><div class="sd">Criamos ou realinhamos a sua identidade visual para comunicar o DNA da sua marca.</div></div><div class="sc"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h6M7 16h4"/></svg><div class="sn">LANDING PAGES</div><div class="sd">Landing Pages estratégicas que transformam visitantes em clientes qualificados.</div></div><div class="sc"><svg viewBox="0 0 24 24"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg><div class="sn">EDIÇÃO DE VÍDEOS</div><div class="sd">Edição profissional de vídeos para reels, stories e campanhas que geram resultado.</div></div><div class="sc"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg><div class="sn">DESIGN</div><div class="sd">Design estratégico para comunicação visual que representa sua marca com consistência.</div></div></div></div></section>
 
-<section class="cases" id="cases"><div class="ct"><div class="sl">Portfólio</div><h2 class="st">Cases de sucesso</h2>
-<div class="case-featured"><div class="case-featured-inner"><div class="case-featured-img"><img src="https://i.imgur.com/4lIbZAN.jpeg" alt="Lu Embalagens"></div><div class="case-info"><div class="case-tag">✨ Case em Destaque</div><div class="case-title">Lu Embalagens</div><div class="case-sub">Gestão 360° de Redes Sociais</div><div class="case-tags"><span class="case-tag-item">Planejamento estratégico</span><span class="case-tag-item">Captação e produção</span><span class="case-tag-item">Edição</span><span class="case-tag-item">Copywriting</span><span class="case-tag-item">Gestão diária</span><span class="case-tag-item">Análise de métricas</span></div><div class="case-metrics"><div class="metric-box"><span class="metric-val">+30%</span><div class="metric-lbl">vendas no site</div></div><div class="metric-box"><span class="metric-val">+15%</span><div class="metric-lbl">conversas qualificadas</div></div><div class="metric-box"><span class="metric-val">2,8K</span><div class="metric-lbl">cliques em links</div></div><div class="metric-box"><span class="metric-val">12K+</span><div class="metric-lbl">interações no perfil</div></div></div></div></div></div>
+<div class="wrap">
 
-<div class="masonry">
-<div class="mcard"><img src="https://i.imgur.com/C0rSRwK.jpg" alt="Ana Vilela"><div class="moverlay"><div class="mnicho">Biomédica · Estética</div><div class="mnome">Dra. Ana Vilela</div><div class="mtags"><span class="mtag">Captação</span><span class="mtag">Edição</span><span class="mtag">Gestão</span></div></div></div>
-<div class="mcard"><img src="https://i.imgur.com/aNePuHt.jpg" alt="FM&V"><div class="moverlay"><div class="mnicho">Advocacia · Jurídico</div><div class="mnome">FM&V Advocacia</div><div class="mtags"><span class="mtag">Estratégia de Conteúdo</span><span class="mtag">Calendário Editorial</span></div></div></div>
-<div class="mcard"><img src="https://i.imgur.com/MmVtEyf.jpg" alt="Dra Maria Tereza"><div class="moverlay"><div class="mnicho">Medicina · Obstetrícia</div><div class="mnome">Dra. Maria Tereza</div><div class="mtags"><span class="mtag">Calendário Editorial</span></div></div></div>
-<div class="mcard"><img src="https://i.imgur.com/Grsm1tK.jpg" alt="Amanda Dias"><div class="moverlay"><div class="mnicho">Biomédica · Estética</div><div class="mnome">Dra. Amanda Dias</div><div class="mtags"><span class="mtag">Captação</span><span class="mtag">Edição</span><span class="mtag">Gestão</span></div></div></div>
-<div class="mcard"><img src="https://i.imgur.com/qifGxpO.jpg" alt="VK Burguer"><div class="moverlay"><div class="mnicho">Alimentação · Gastronomia</div><div class="mnome">VK Burguer</div><div class="mtags"><span class="mtag">Captação</span><span class="mtag">Edição</span><span class="mtag">Gestão</span></div></div></div>
-<div class="mcard"><img src="https://i.imgur.com/cXcNvcU.jpg" alt="Bianco"><div class="moverlay"><div class="mnicho">Serviços · Lavanderia</div><div class="mnome">Bianco Lavanderias</div><div class="mtags"><span class="mtag">Estratégia de Conteúdo</span><span class="mtag">Calendário Editorial</span></div></div></div>
-<div class="mcard"><img src="https://i.imgur.com/NGE5bm6.jpg" alt="ADR"><div class="moverlay"><div class="mnicho">Imobiliário · Incorporadora</div><div class="mnome">ADR Empreendimentos</div><div class="mtags"><span class="mtag">Calendário Editorial</span></div></div></div>
-<div class="mcard"><img src="https://i.ibb.co/mFzBDC59/Imagem-do-Whats-App-de-2025-10-27-s-19-11-20-1db38a55.jpg" alt="Natália França"><div class="moverlay"><div class="mnicho">Nutrição · Segurança Alimentar</div><div class="mnome">Natália França</div><div class="mtags"><span class="mtag">Captação</span><span class="mtag">Edição</span><span class="mtag">Gestão</span></div></div></div>
-<div class="mcard"><img src="https://i.ibb.co/rR4kDPSL/Imagem-do-Whats-App-de-2025-10-27-s-19-11-21-5c3f826b.jpg" alt="Natalia Monteiro"><div class="moverlay"><div class="mnicho">Fisioterapia · Gestante</div><div class="mnome">Natalia Monteiro</div><div class="mtags"><span class="mtag">Captação</span><span class="mtag">Edição</span><span class="mtag">Gestão</span></div></div></div>
-<div class="mcard"><img src="https://i.ibb.co/nqFKW19g/Imagem-do-Whats-App-de-2025-10-27-s-19-11-20-cb00776f.jpg" alt="Vivacine"><div class="moverlay"><div class="mnicho">Saúde · Vacinação</div><div class="mnome">Vivacine</div><div class="mtags"><span class="mtag">Calendário Editorial</span></div></div></div>
-<div class="mcard"><img src="https://i.ibb.co/rKwP94Xm/Imagem-do-Whats-App-de-2025-10-27-s-19-11-21-75de415c.jpg" alt="Advogo"><div class="moverlay"><div class="mnicho">Direito · Popular</div><div class="mnome">Advogo Pra Você</div><div class="mtags"><span class="mtag">Estratégia de Conteúdo</span><span class="mtag">Calendário Editorial</span></div></div></div>
-</div><div style="margin-top:60px"><div class="sl">Outros projetos</div><h2 class="st">Mais do nosso trabalho</h2><div class="port-grid"><div class="port-item"><img src="https://i.ibb.co/x8z71VSd/Imagem-do-Whats-App-de-2025-10-27-s-19-11-20-7c540f51.jpg" alt="Cândido Lima"><div class="port-overlay"><div class="port-label">Cândido Lima · Advocacia</div></div></div><div class="port-item"><img src="https://i.ibb.co/wF5cWfTj/Imagem-do-Whats-App-de-2025-10-27-s-19-11-21-546ea9dd.jpg" alt="CMRD"><div class="port-overlay"><div class="port-label">CMRD Advogados</div></div></div><div class="port-item"><img src="https://i.ibb.co/JjvXRZk4/Imagem-do-Whats-App-de-2025-10-27-s-19-11-21-849a509f.jpg" alt="Dra Márcia"><div class="port-overlay"><div class="port-label">Dra. Márcia Fonseca</div></div></div><div class="port-item"><img src="https://i.ibb.co/G3PWftNy/Imagem-do-Whats-App-de-2025-10-27-s-19-11-20-2e8733cf.jpg" alt="Rembrandt"><div class="port-overlay"><div class="port-label">Rembrandt Asfora · Advocacia</div></div></div></div></div>
+  <header class="prof">
+    <div class="ring"><img class="av" id="av" src="gabi.jpg" alt="Gabi Nolasco" style="object-fit:cover;display:block;cursor:pointer"></div>
+    <div>
+      <div class="uname"><b>Gabrielle Nolasco | Social Media</b><a class="wa-ic" href="https://wa.me/5511934445511" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91A9.9 9.9 0 0 0 12.04 2zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.22 8.22 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.24c0 4.54-3.7 8.24-8.23 8.24zm4.52-6.17c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.55.12-.16.25-.63.8-.77.96-.14.16-.28.18-.53.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.28.37-.43.12-.14.16-.25.25-.41.08-.16.04-.3-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.3-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.19 1.12.16 1.55.1.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.07.14-1.17-.06-.1-.22-.16-.47-.28z"/></svg></a></div>
+      <div class="handle">@gabriellenolasco</div>
+      <div class="bio"><span class="ln">Gestão de redes sociais para quem cansou de tentar dar conta de tudo sozinho</span><br><span class="ln">Foque no que só você sabe fazer e delegue sua produção de conteúdo</span><br><a class="bio-wa" href="https://wa.me/5511934445511" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91A9.9 9.9 0 0 0 12.04 2zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.22 8.22 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.24c0 4.54-3.7 8.24-8.23 8.24zm4.52-6.17c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.55.12-.16.25-.63.8-.77.96-.14.16-.28.18-.53.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.28.37-.43.12-.14.16-.25.25-.41.08-.16.04-.3-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.3-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.19 1.12.16 1.55.1.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.07.14-1.17-.06-.1-.22-.16-.47-.28z"/></svg></a></div>
+      <div class="acts">
+        
+        
+      </div>
+    </div>
+  </header>
 
-<div style="margin-top:60px"><div class="sl">Projetos em parceria</div><h2 class="st">Colaboração com Agências</h2><div class="agencia-grid"><div class="port-item"><img src="https://i.imgur.com/KdUTB4S.jpeg" alt="P1"><div class="port-overlay"><div class="port-label">Branding & Identidade Visual</div></div></div><div class="port-item"><img src="https://i.imgur.com/XM1dBQL.jpeg" alt="P2"><div class="port-overlay"><div class="port-label">Estratégia de Conteúdo</div></div></div><div class="port-item"><img src="https://i.imgur.com/j6xDSIU.jpeg" alt="P3"><div class="port-overlay"><div class="port-label">Conteúdo Educativo</div></div></div><div class="port-item"><img src="https://i.imgur.com/WHP4hji.jpeg" alt="P4"><div class="port-overlay"><div class="port-label">Posicionamento Digital</div></div></div><div class="port-item"><img src="https://i.imgur.com/LSVWcZ9.jpeg" alt="P5"><div class="port-overlay"><div class="port-label">Design & Criatividade</div></div></div></div><div class="agencia-note">💼 Alguns projetos apresentados nesta seção foram desenvolvidos em colaboração com agências, onde atuei especificamente em copywriting, roteiros e estratégia de conteúdo.</div></div>
+  <nav class="hl" aria-label="Destaques">
+    <a href="#servicos"><span><i>Serviços</i></span>Serviços</a>
+    <a href="#cases"><span><i>Cases</i></span>Cases</a>
+    
+    <a href="#quiz"><span><i>Quiz</i></span>Quiz</a>
+    <a href="#depoimentos"><span><i>Clientes</i></span>Clientes</a>
+  </nav>
 
-</div></section>
+  
 
-<section class="ab" id="ab"><div class="ct"><div class="sl">Quem somos</div><h2 class="manifesto-titulo">Conteúdo com propósito, <span>posicionamento com resultado</span></h2><p class="manifesto-texto">5 anos cuidando de marcas de verdade, em nichos que exigem cuidado, saúde, gastronomia, construção civil, advocacia, educação e muito mais. Cada segmento tem sua própria linguagem, e a gente não usa a mesma fórmula pra todo mundo.</p><div class="manifesto-lista"><div class="manifesto-item"><div class="manifesto-dot"></div><p>A gente entende o seu nicho antes de postar qualquer coisa</p></div><div class="manifesto-item"><div class="manifesto-dot"></div><p>Construímos presença que gera confiança, não só curtida</p></div><div class="manifesto-item"><div class="manifesto-dot"></div><p>Trazemos gente nova pro seu perfil, com intenção</p></div><div class="manifesto-item"><div class="manifesto-dot"></div><p>Cada conteúdo nasce de estratégia, não de desespero</p></div><div class="manifesto-item" style="grid-column:span 2"><div class="manifesto-dot"></div><p>Você tem acompanhamento constante, não silêncio até o próximo relatório</p></div></div></div></section>
+  <div class="posts" id="servicos">
+    <button class="post k" data-t="Social media" data-x="Você entrega o seu perfil para a gente. Cuidamos do calendário, da produção e da publicação, sempre com a sua voz, para você não precisar parar o seu dia para postar.<br><br><b>É para você se:</b><br>• não tem tempo para criar post todo dia<br>• já tentou postar sozinha e desistiu no meio<br>• quer um perfil com cara de marca e constância" type="button"><div class="in"><span class="t">Social media</span><span class="s">Gestão completa</span></div></button>
+    <button class="post" data-t="Storymaker" data-x="Você tem um evento, uma inauguração ou um lançamento e quer conteúdo do momento sem precisar de equipe própria de filmagem. A gente cobre, edita e entrega pronto para você postar.<br><br><b>É para você se:</b><br>• tem evento ou lançamento marcado<br>• quer registrar o momento sem parar para gravar<br>• precisa de stories e reels do dia" type="button"><div class="in"><span class="t">Storymaker</span><span class="s">Cobertura de eventos</span></div></button>
+    <button class="post a" data-t="Consultoria" data-x="Você quer produzir o seu próprio conteúdo, mas precisa de um caminho claro. A gente define a estratégia, monta os temas e acompanha você na execução, para você postar com segurança.<br><br><b>É para você se:</b><br>• quer postar sozinha, mas não sabe por onde começar<br>• já posta, mas não sabe o que funciona<br>• quer aprender a criar conteúdo com método" type="button"><div class="in"><span class="t">Consultoria</span><span class="s">Estratégia e execução</span></div></button>
+    <button class="post c" data-t="Tráfego pago" data-x="Você já tem um perfil que funciona e quer colocar investimento para render mais. A gente monta a campanha no Meta Ads, testa os anúncios e acompanha os números de perto.<br><br><b>É para você se:</b><br>• já tem conteúdo que dá resultado<br>• tem uma oferta clara para vender<br>• quer investir com acompanhamento de perto" type="button"><div class="in"><span class="t">Tráfego pago</span><span class="s">Meta Ads</span></div></button>
+    <button class="post a" data-t="Identidade visual" data-x="Logo, paleta de cores, tipografia e manual para a sua marca ser reconhecida em qualquer lugar. Pode ser uma criação do zero ou um realinhamento do que você já tem.<br><br><b>É para você se:</b><br>• ainda não tem marca definida<br>• a sua marca não representa mais o seu negócio<br>• quer que cada post tenha a mesma cara<br><br><b>Não tem orçamento para isso agora?</b><br>Existe o Alinhamento visual: paleta, tipografia, guia de uso e 6 artes editáveis, para você postar com a cara da sua marca sem investir tanto" type="button"><div class="in"><span class="t">Identidade visual</span><span class="s">Logo, cores e tipografia</span></div></button>
+    <button class="post k" data-t="Landing pages" data-x="Uma página focada em uma única ação, como agendar, chamar no WhatsApp ou comprar, pensada para transformar quem chega em cliente.<br><br><b>É para você se:</b><br>• recebe visitas, mas quase ninguém chama<br>• tem um lançamento, curso ou serviço específico<br>• quer um link para colocar na bio" type="button"><div class="in"><span class="t">Landing pages</span><span class="s">Conversão</span></div></button>
+    <button class="post k" data-t="Edição de vídeos" data-x="Edição para reels, stories e vídeos de campanha, com ritmo, legenda e cortes pensados para prender a atenção nos primeiros segundos.<br><br><b>É para você se:</b><br>• tem vídeos gravados parados no celular<br>• quer reels com cara profissional sem editar sozinha<br>• precisa de volume de vídeo por mês" type="button"><div class="in"><span class="t">Edição de vídeos</span><span class="s">Reels e stories</span></div></button>
+    <button class="post c" data-t="Design" data-x="Artes para feed, stories, apresentações e materiais, sempre na identidade da sua marca, para a comunicação ficar consistente em tudo.<br><br><b>É para você se:</b><br>• precisa de artes com frequência<br>• já tem marca e quer manter o padrão<br>• quer materiais que combinam entre si" type="button"><div class="in"><span class="t">Design</span><span class="s">Comunicação visual</span></div></button>
+    <button class="post a" data-t="Nichos" data-x="✦ Dermatologista<br>✦ Ginecologista<br>✦ Obstetra<br>✦ Psicóloga<br>✦ Psicanalista<br>✦ Biomédica<br>✦ Dentista<br>✦ Cirurgião plástico<br>✦ Nutricionista<br>✦ Fisioterapeuta<br>✦ Clínica de vacinação<br>✦ Consultora de sono e amamentação<br>✦ Studio de pilates<br>✦ Nail designer<br>✦ Lash lifting<br>✦ Escritório de advocacia<br>✦ Advogados<br>✦ Peças de luxo<br>✦ Second hand<br>✦ Expositor de joias<br>✦ Hamburgueria<br>✦ Lavanderia<br>✦ Impressão 3D<br>✦ Steel frame<br>✦ Coworking<br>✦ Marca pessoal<br>✦ Sistema para projetos" type="button"><div class="in"><span class="t">Nichos</span><span class="s">Segmentos atendidos</span></div></button>
+    <button class="post" data-t="Quer entrar no mercado de social media?" data-x="Eu te ensino do zero como trabalhar com social media, desde o posicionamento até a captação das primeiras clientes.<br><br><b>É para você se:</b><br>• quer virar social media, mas não sabe por onde começar<br>• estuda o assunto, mas ainda não tem clientes<br>• quer aprender a precificar e captar" type="button"><div class="in"><span class="t">Para social medias</span><span class="s">Do zero</span></div></button>
+    <button class="post k" data-go="depoimentos" type="button"><div class="in"><span class="t">Depoimentos</span><span class="s">Feedbacks e resultados</span></div></button>
+    <button class="post c" data-go="quiz" type="button"><div class="in"><span class="t">Quiz</span><span class="s">Conte seu projeto</span></div></button>
+  </div>
 
-<section class="forw"><div class="ct"><div class="sl">Para quem</div><h2 class="st">Atendemos quem leva o negócio a sério</h2><div class="fw-grid"><div class="fw-card"><div class="fw-icon"><svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="currentColor"/></svg></div><h3>Profissionais de Saúde</h3><p>Médicos, biomédicas, nutricionistas e odontologistas que precisam de presença digital com responsabilidade e autoridade</p></div><div class="fw-card"><div class="fw-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" stroke="currentColor"/><polyline points="9,22 9,12 15,12 15,22" stroke="currentColor"/></svg></div><h3>Negócios Locais</h3><p>Restaurantes, lavanderias, autoescolas e serviços locais que querem ser encontrados, lembrados e escolhidos</p></div><div class="fw-card"><div class="fw-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor"/></svg></div><h3>Jurídico e Financeiro</h3><p>Escritórios e advogados que querem construir uma marca forte com mais visibilidade</p></div><div class="fw-card"><div class="fw-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor"/><path d="M12 8v4l3 3" stroke="currentColor"/></svg></div><h3>Empreendedores</h3><p>Donos de negócio que querem parar de improvisar nas redes e ter uma presença que trabalha por eles</p></div><div class="fw-card"><div class="fw-icon"><svg viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" stroke="currentColor"/></svg></div><h3>Infoprodutores</h3><p>Quem vende conhecimento, cursos ou mentorias e precisa de conteúdo que conecta e converte</p></div><div class="fw-card"><div class="fw-icon"><svg viewBox="0 0 24 24"><path d="M3 3v18h18M7 16l4-4 4 4 6-6" stroke="currentColor"/></svg></div><h3>Incorporadoras e Imobiliárias</h3><p>Empresas que precisam de presença premium e conteúdo que transmite credibilidade</p></div><div class="fw-card"><div class="fw-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" stroke="currentColor"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" stroke="currentColor"/></svg></div><h3>Indústria e Serviços B2B</h3><p>Empresas que vendem para outras empresas e precisam se posicionar como referência no setor</p></div><div class="fw-card"><div class="fw-icon"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" stroke="currentColor"/></svg></div><h3>Moda e Lifestyle</h3><p>Marcas que vivem de imagem e precisam de conteúdo que vende estilo de vida, não só produto</p></div></div></div></section>
+  <section class="sec" id="cases">
+    <span class="k">Cases</span>
+    <h2>Resultados <em>reais</em></h2>
+    <p class="lead">Negócios de segmentos diferentes, cada um com a sua linguagem</p>
+    <div class="cases">
+      <figure class="case"><img src="case-isabely.jpg" alt="Feed da Isabely Souza, fisioterapeuta" loading="lazy"><figcaption><h3>Isabely Souza</h3></figcaption></figure>
+      <figure class="case"><img src="case-jamile.jpg" alt="Feed da Jamile, fisioterapeuta focada em pós-parto" loading="lazy"><figcaption><h3>Jamile Rodrigues</h3></figcaption></figure>
+      <figure class="case"><img src="case-cinthia.jpg" alt="Feed da Cinthia Pallotty, UGC" loading="lazy"><figcaption><h3>Cinthia Pallotty</h3></figcaption></figure>
+      <figure class="case"><img src="case-billbo.jpg" alt="Feed da Billbo" loading="lazy"><figcaption><h3>Billbo</h3></figcaption></figure>
+      <figure class="case"><img src="case-lordi.jpg" alt="Feed da Lor'di Bonates" loading="lazy"><figcaption><h3>Lor'di Bonates</h3></figcaption></figure>
+      <figure class="case"><img src="case-assistente.jpg" alt="Feed da Assistente Virtual" loading="lazy"><figcaption><h3>Assistente Virtual</h3></figcaption></figure>
+      
+      <figure class="case"><img src="case-fmv.jpg" alt="Feed da FM&amp;V Advocacia" loading="lazy"><figcaption><h3>FM&amp;V Advocacia</h3></figcaption></figure>
+      <figure class="case"><img src="case-driks.jpg" alt="Feed da Dríka Giraldi, psicanalista" loading="lazy"><figcaption><h3>Dríka Giraldi</h3></figcaption></figure>
+      <figure class="case"><img src="case-marianne.jpg" alt="Feed da Marianne Sousa, psicóloga" loading="lazy"><figcaption><h3>Marianne Sousa</h3></figcaption></figure>
+      <figure class="case"><img src="case-ana.jpg" alt="Feed da Dra. Ana Vilela" loading="lazy"><figcaption><h3>Dra. Ana Vilela</h3></figcaption></figure>
+      <figure class="case"><img src="case-amanda.jpg" alt="Feed da Dra. Amanda Dias" loading="lazy"><figcaption><h3>Dra. Amanda Dias</h3></figcaption></figure>
+      <figure class="case"><img src="case-vk.jpg" alt="Feed do VK Burguer" loading="lazy"><figcaption><h3>VK Burguer</h3></figcaption></figure>
+      <figure class="case"><img src="case-lu.jpg" alt="Feed da Lu Embalagens" loading="lazy"><figcaption><h3>Lu Embalagens</h3></figcaption></figure>
+      <figure class="case"><img src="case-bianco.jpg" alt="Feed da Bianco Lavanderias" loading="lazy"><figcaption><h3>Bianco Lavanderias</h3></figcaption></figure>
+      <figure class="case"><img src="case-natalia.jpg" alt="Feed da Natália Monteiro" loading="lazy"><figcaption><h3>Natália Monteiro</h3></figcaption></figure>
+      <figure class="case"><img src="case-claudia.jpg" alt="Feed da Dra. Cláudia Santoro" loading="lazy"><figcaption><h3>Dra. Cláudia Santoro</h3></figcaption></figure>
+      <figure class="case"><img src="case-natalino.jpg" alt="Feed do Dr. Natalino Mazzillo" loading="lazy"><figcaption><h3>Dr. Natalino Mazzillo</h3></figcaption></figure>
+    </div>
+  </section>
 
-<section class="rv" id="rv"><div class="ct"><div class="sl">Depoimentos</div><h2 class="st">O que nossos clientes dizem</h2><div class="rg"><div class="rc"><div class="rh"><div class="ra">MC</div><div><div class="rn">Maria C.</div><div class="rs">★★★★★</div></div></div><div class="rt">"Contratar o marketing da Gabi foi a melhor escolha para a minha empresa, nossa parceria perdura há anos e não troco por nada."</div></div><div class="rc"><div class="rh"><div class="ra">TJ</div><div><div class="rn">Thais J.</div><div class="rs">★★★★★</div></div></div><div class="rt">"Não sei como essa empresa viveu tanto tempo sem todo esse suporte incrível que recebemos da Gabi e de toda sua equipe."</div></div><div class="rc"><div class="rh"><div class="ra">JM</div><div><div class="rn">Jéssica M.</div><div class="rs">★★★★★</div></div></div><div class="rt">"Demorei pra entender o quão importante é ter uma profissional para gerenciar as redes sociais do meu negócio, hoje só agradeço a Deus por ter colocado a Gabi na minha vida."</div></div><div class="rc"><div class="rh"><div class="ra">RS</div><div><div class="rn">Renata S.</div><div class="rs">★★★★★</div></div></div><div class="rt">"Trabalhar com a Nolasco Agência transformou a forma como meus pacientes me enxergam. Hoje tenho uma presença digital que reflete de verdade quem eu sou como profissional."</div></div><div class="rc"><div class="rh"><div class="ra">CF</div><div><div class="rn">Carolina F.</div><div class="rs">★★★★★</div></div></div><div class="rt">"Desde que a Gabi assumiu as redes do meu negócio, o conteúdo conecta de verdade com os meus clientes. O crescimento foi consistente e orgânico."</div></div><div class="rc"><div class="rh"><div class="ra">LP</div><div><div class="rn">Letícia P.</div><div class="rs">★★★★★</div></div></div><div class="rt">"A Nolasco Agência entendeu a linguagem da nossa marca logo de cara. Conteúdo estratégico, pontual e que realmente funciona."</div></div></div></div></section>
+  <section class="sec" id="parcerias">
+    <span class="k">Parcerias com agências</span>
+    <h2>Projetos <em>em parceria</em></h2>
+    <div class="cases">
+      <figure class="case"><img src="parc-nara.jpg" alt="Feed da Nara Lauers" loading="lazy"><figcaption><h3>Nara Lauers</h3></figcaption></figure>
+      <figure class="case"><img src="parc-camila.jpg" alt="Feed da Camila Cassiano" loading="lazy"><figcaption><h3>Camila Cassiano</h3></figcaption></figure>
+      <figure class="case"><img src="parc-drapaula.jpg" alt="Feed da Dra. Paula Battaglini" loading="lazy"><figcaption><h3>Dra. Paula Battaglini</h3></figcaption></figure>
+      <figure class="case"><img src="parc-space.jpg" alt="Feed do Space Orocaba" loading="lazy"><figcaption><h3>Space Orocaba</h3></figcaption></figure>
+      <figure class="case"><img src="parc-projetura.jpg" alt="Feed da Projetura" loading="lazy"><figcaption><h3>Projetura</h3></figcaption></figure>
+      <figure class="case"><img src="parc-adr.jpg" alt="Feed da ADR Empreendimentos" loading="lazy"><figcaption><h3>ADR Empreendimentos</h3></figcaption></figure>
+      <figure class="case"><img src="parc-maria-tereza.jpg" alt="Feed da Dra. Maria Tereza" loading="lazy"><figcaption><h3>Dra. Maria Tereza</h3></figcaption></figure>
+      <figure class="case"><img src="parc-vivacine.jpg" alt="Feed da Vivacine" loading="lazy"><figcaption><h3>Vivacine</h3></figcaption></figure>
+      <figure class="case"><img src="parc-asfora.jpg" alt="Feed da Asfora Advocacia" loading="lazy"><figcaption><h3>Asfora Advocacia</h3></figcaption></figure>
+      <figure class="case"><img src="parc-candido.jpg" alt="Feed da Cândido e Lima" loading="lazy"><figcaption><h3>Cândido e Lima</h3></figcaption></figure>
+    </div>
+  </section>
 
-<section class="res"><div class="ct"><div class="sl">Números reais</div><h2 class="st">Resultados reais dos nossos clientes</h2><div class="resg"><div class="mc"><span class="mn">+30%</span><span class="mt">em vendas</span><div class="md">O que já entregamos e comprovamos com case real</div></div><div class="mc"><span class="mn">+40</span><span class="mt">clientes atendidos</span><div class="md">De saúde a gastronomia, de advocacia a imóveis, cada nicho com sua própria estratégia</div></div><div class="mc"><span class="mn">5</span><span class="mt">anos de experiência</span><div class="md">Cuidando de marcas de verdade, com consistência e sem fórmula pronta</div></div></div></div></section>
+  <section class="sec" id="para-quem">
+    <span class="k">Para quem</span>
+    <h2>Atendemos quem leva o negócio <em>a sério</em></h2>
+    <div class="pq-card">
+      <div class="pq-row"><span class="pq-n">01.</span><div><h3 class="pq-t">Profissionais de Saúde</h3><p>Médicos, biomédicas, nutricionistas e odontologistas que precisam de presença digital com responsabilidade e autoridade</p></div></div>
+      <div class="pq-row"><span class="pq-n">02.</span><div><h3 class="pq-t">Negócios Locais</h3><p>Restaurantes, lavanderias, autoescolas e serviços locais que querem ser encontrados, lembrados e escolhidos</p></div></div>
+      <div class="pq-row"><span class="pq-n">03.</span><div><h3 class="pq-t">Jurídico e Financeiro</h3><p>Escritórios e advogados que querem construir uma marca forte com mais visibilidade</p></div></div>
+      <div class="pq-row"><span class="pq-n">04.</span><div><h3 class="pq-t">Empreendedores</h3><p>Donos de negócio que querem parar de improvisar nas redes e ter uma presença que trabalha por eles</p></div></div>
+      <div class="pq-row"><span class="pq-n">05.</span><div><h3 class="pq-t">Infoprodutores</h3><p>Quem vende conhecimento, cursos ou mentorias e precisa de conteúdo que conecta e converte</p></div></div>
+      <div class="pq-row"><span class="pq-n">06.</span><div><h3 class="pq-t">Incorporadoras e Imobiliárias</h3><p>Empresas que precisam de presença premium e conteúdo que transmite credibilidade</p></div></div>
+      <div class="pq-row"><span class="pq-n">07.</span><div><h3 class="pq-t">Indústria e Serviços B2B</h3><p>Empresas que vendem para outras empresas e precisam se posicionar como referência no setor</p></div></div>
+      <div class="pq-row"><span class="pq-n">08.</span><div><h3 class="pq-t">Moda e Lifestyle</h3><p>Marcas que vivem de imagem e precisam de conteúdo que vende estilo de vida, não só produto</p></div></div>
+      <p class="pq-foot">Cada negócio tem um jeito próprio de aparecer. Vamos descobrir o seu.</p>
+    </div>
+  </section>
 
-<section class="cn" id="cn"><div class="ct"><div class="sl" style="color:rgba(255,255,255,.5)">Vamos conversar</div><h2 class="st">Quer saber mais como funciona e receber um plano estratégico e exclusivo para a sua empresa?</h2><p>Preencha aqui ou entre em contato com a Gabi</p><div class="cf"><div class="fg"><label>Nome</label><input type="text" placeholder="Seu nome completo"></div><div class="fg"><label>WhatsApp</label><input type="tel" placeholder="(11) 99999-9999"></div><button class="sbtn">Enviar</button><div class="wd"><span>ou</span></div><a href="https://wa.me/5511934445511?text=Ol%C3%A1%20Gabrielle!%20Vi%20sua%20landing%20page%20e%20gostaria%20de%20saber%20mais%20sobre%20como%20a%20Nolasco%20Ag%C3%AAncia%20pode%20ajudar%20minha%20empresa." class="wbtn" target="_blank">💬 Fale com a Gabi</a></div></div></section>
+  <section class="sec" id="depoimentos">
+    <span class="k dep-k">Feedbacks e resultados</span>
+    <h2>Quem já <em>trabalhou</em> comigo</h2>
+    <p class="lead">Alguns feedbacks de quem já trabalhou com a gente, e os números que vieram depois</p>
+    <div class="strip" id="faixa">
+      <figure><img src="depo-4.png" alt="Depoimento de cliente com resultado" loading="lazy"></figure>
+      <figure><img src="depo-1.png" alt="Depoimento de cliente com resultado" loading="lazy"></figure>
+      <figure><img src="depo-2.png" alt="Depoimento de cliente com resultado" loading="lazy"></figure>
+      <figure><img src="depo-3.png" alt="Depoimento de cliente com resultado" loading="lazy"></figure>
+    </div>
+    <p class="strip-hint">Arraste para ver mais ↔</p>
+  </section>
 
-<footer><div class="ct"><p>© 2026 Nolasco Agência · Contando histórias que conectam</p></div></footer>
+  <section class="sec" id="quiz">
+    <span class="k">Quiz</span>
+    <h2>Conta um pouco <em>do seu</em> projeto</h2>
+    <p class="lead">Preencha em um minuto e eu já começo a pensar no seu caso</p>
+    <form class="quiz" id="qf">
+      <label class="fl">Qual é o seu nome? <span>*</span><input class="fi" name="nome" required placeholder="Seu nome"></label>
+      <label class="fl">Qual é o nome da sua empresa? <span>*</span><input class="fi" name="empresa" required placeholder="Nome da empresa"></label>
+      <label class="fl">Qual é o Instagram da sua empresa? <span>*</span><input class="fi" name="insta" required placeholder="@suaempresa"></label>
+      <label class="fl">Qual serviço você procura? <span>*</span>
+        <select class="fi" name="servico" required>
+          <option value="" disabled selected>Selecione um serviço</option>
+          <option>Social media</option>
+          <option>Storymaker</option>
+          <option>Consultoria</option>
+          <option>Tráfego pago</option>
+          <option>Identidade visual</option>
+          <option>Landing pages</option>
+          <option>Edição de vídeos</option>
+          <option>Design</option>
+          <option>Outro</option>
+        </select>
+      </label>
+      <label class="fl">Qual é a sua principal dificuldade hoje? <span>*</span>
+        <select class="fi" name="dificuldade" required>
+          <option value="" disabled selected>Selecione uma opção</option>
+          <option>Não tenho tempo para postar</option>
+          <option>Não sei o que postar</option>
+          <option>Meu perfil não transmite profissionalismo</option>
+          <option>Quero atrair mais clientes</option>
+          <option>Outro</option>
+        </select>
+      </label>
+      <label class="fl">Qual é o investimento disponível para o projeto? <span>*</span>
+        <select class="fi" name="investimento" required>
+          <option value="" disabled selected>Selecione uma faixa</option>
+          <option>Até R$ 900</option>
+          <option>De R$ 900 a R$ 1.500</option>
+          <option>De R$ 1.500 a R$ 2.500</option>
+          <option>De R$ 2.500 a R$ 4.000</option>
+          <option>Acima de R$ 4.000</option>
+          <option>Ainda estou avaliando</option>
+        </select>
+      </label>
+      <label class="fl">Quando pretende começar? <span>*</span>
+        <select class="fi" name="quando" required>
+          <option value="" disabled selected>Selecione uma opção</option>
+          <option>O quanto antes</option>
+          <option>Nos próximos 30 dias</option>
+          <option>Nos próximos 60 dias</option>
+          <option>Estou pesquisando para mais adiante</option>
+        </select>
+      </label>
+      <label class="fl">Gostaria de me contar mais alguma coisa?
+        <textarea class="fi" name="msg" rows="4" placeholder="Me conte um pouco mais sobre o seu projeto (opcional)"></textarea>
+      </label>
+      <button class="btn fbtn" type="submit">Enviar e falar com a Gabi</button>
+    </form>
+  </section>
+
+  <footer class="foot" id="contato">
+    <h2>Vamos <em>conversar</em></h2>
+    <p>(11) 93444-5511</p>
+    <a class="btn" href="https://wa.me/5511934445511?text=Ol%C3%A1%20Gabi!%20Vi%20sua%20p%C3%A1gina%20e%20quero%20saber%20mais." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+  <div style="display:flex;gap:16px;justify-content:center;margin-top:24px;font-size:14px;flex-wrap:wrap"><a href="https://www.gabinolasco.com.br" target="_blank" rel="noopener" style="color:var(--ink)">gabinolasco.com.br</a><a href="https://wa.me/5511934445511" target="_blank" rel="noopener" style="color:var(--ink)">WhatsApp</a></div></footer>
+
+</div>
+
+<dialog id="stv">
+  <button class="sv-nav" id="sv-prev" type="button" aria-label="Anterior"></button>
+  <button class="sv-nav" id="sv-next" type="button" aria-label="Próximo"></button>
+  <button class="x" id="sv-close" type="button" aria-label="Fechar">×</button>
+  <div id="sv-bar"></div>
+  <div id="sv-body"></div>
+</dialog>
+
+<dialog id="imgdlg">
+  <button class="x" type="button" id="imgx" aria-label="Fechar" style="color:var(--bg)">×</button>
+  <img id="imgbig" src="" alt="" style="display:block;width:100%;height:auto;border-radius:10px">
+  <p id="imgname" style="color:var(--bg);text-align:center;margin:12px 0 0;font-weight:700"></p>
+</dialog>
+
+<dialog id="dlg">
+  <button class="x" type="button" id="dx-close" aria-label="Fechar">×</button>
+  <h3 id="dt"></h3>
+  <p id="dtx"></p>
+  <a class="btn" id="dbtn" href="https://wa.me/5511934445511" target="_blank" rel="noopener">Quero saber mais</a>
+</dialog>
+
 <script>
-document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',function(e){e.preventDefault();const t=document.querySelector(this.getAttribute('href'));if(t)t.scrollIntoView({behavior:'smooth'})})});
-window.addEventListener('scroll',()=>{document.querySelector('header').style.boxShadow=window.scrollY>50?'0 2px 20px rgba(0,0,0,0.08)':'none'});
+/* fotos dos cases */
+const idlg = document.getElementById('imgdlg');
+document.querySelectorAll('.case').forEach(f => f.addEventListener('click', () => {
+  const im = f.querySelector('img');
+  document.getElementById('imgbig').src = im.getAttribute('src');
+  document.getElementById('imgbig').alt = im.alt;
+  document.getElementById('imgname').textContent = f.querySelector('h3').textContent;
+  idlg.showModal();
+}));
+document.getElementById('imgx').onclick = () => idlg.close();
+idlg.addEventListener('click', e => { if (e.target === idlg) idlg.close(); });
+
+/* post details */
+const dlg = document.getElementById('dlg');
+document.querySelectorAll('.post').forEach(p => p.addEventListener('click', () => {
+  if (p.dataset.go) { document.getElementById(p.dataset.go).scrollIntoView({ behavior: 'smooth' }); return; }
+  document.getElementById('dt').textContent = p.dataset.t;
+  document.getElementById('dtx').innerHTML = p.dataset.x;
+  document.getElementById('dbtn').href = 'https://wa.me/5511934445511?text=' + encodeURIComponent('Oi, Gabi! Vi o destaque ' + p.dataset.t + ' na sua página e quero saber mais.');
+  dlg.showModal();
+}));
+document.getElementById('dx-close').onclick = () => dlg.close();
+dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+
+/* stories da foto de perfil: coloque os arquivos aqui, por exemplo { src: 'story-1.jpg' } */
+const STORIES = [{ src: 'story-video-1.mp4' }, { src: 'story-video-2.mp4' }, { src: 'story-carole.jpg' }, { src: 'story-marianne.jpg' }, { src: 'story-image-2.jpg', link: 'https://wa.me/5511934445511' }];
+const sv = document.getElementById('stv');
+let svi = 0;
+let svTimer = null;
+function svBar(dur) {
+  const bar = document.getElementById('sv-bar');
+  bar.innerHTML = '';
+  STORIES.forEach((_, i) => {
+    const seg = document.createElement('i');
+    const fill = document.createElement('b');
+    if (i < svi) fill.style.width = '100%';
+    else if (i === svi) fill.style.animation = 'svfill ' + dur + 's linear forwards';
+    seg.appendChild(fill);
+    bar.appendChild(seg);
+  });
+}
+function svShow() {
+  clearTimeout(svTimer);
+  const host = document.getElementById('sv-body');
+  host.innerHTML = '';
+  const body = document.createElement('div');
+  body.className = 'sv-wrap';
+  host.appendChild(body);
+  if (!STORIES.length) { body.textContent = 'Stories em breve'; return; }
+  const s = STORIES[svi];
+  if (/\.mp4$/i.test(s.src)) {
+    const v = document.createElement('video');
+    v.src = s.src;
+    v.autoplay = true;
+    v.playsInline = true;
+    v.addEventListener('loadedmetadata', () => svBar(v.duration));
+    v.addEventListener('ended', svNext);
+    body.appendChild(v);
+    svBar(6);
+    v.play().catch(() => {});
+  } else {
+    const img = document.createElement('img');
+    img.src = s.src;
+    img.alt = '';
+    body.appendChild(img);
+    svBar(6);
+    svTimer = setTimeout(svNext, 6000);
+  }
+  if (s.title) {
+    const t = document.createElement('div');
+    t.className = 'sv-title';
+    t.innerHTML = s.title;
+    body.appendChild(t);
+  }
+  if (s.cover) {
+    const c = document.createElement('div');
+    c.className = 'sv-cover';
+    c.style.top = s.cover.top;
+    c.style.height = s.cover.height;
+    c.innerHTML = s.cover.text;
+    body.appendChild(c);
+  }
+  if (s.link) {
+    const a = document.createElement('a');
+    a.className = 'sv-link';
+    a.href = s.link;
+    a.target = '_blank';
+    a.rel = 'noopener';
+    a.setAttribute('aria-label', 'Chamar no WhatsApp');
+    body.appendChild(a);
+  }
+}
+function svNext() {
+  svi++;
+  if (svi >= STORIES.length) { sv.close(); return; }
+  svShow();
+}
+document.getElementById('av').addEventListener('click', () => { svi = 0; svShow(); sv.showModal(); });
+document.getElementById('sv-prev').onclick = () => { if (svi > 0) { svi--; svShow(); } };
+document.getElementById('sv-next').onclick = () => svNext();
+document.getElementById('sv-close').onclick = () => sv.close();
+sv.addEventListener('click', e => { if (e.target === sv) sv.close(); });
+sv.addEventListener('close', () => { clearTimeout(svTimer); const v = document.querySelector('#sv-body video'); if (v) v.pause(); });
+
+/* faixa de depoimentos e resultados */
+document.querySelectorAll('.strip figure').forEach(f => f.addEventListener('click', () => {
+  const im = f.querySelector('img');
+  document.getElementById('imgbig').src = im.getAttribute('src');
+  document.getElementById('imgbig').alt = im.alt;
+  document.getElementById('imgname').textContent = f.querySelector('.tag') ? f.querySelector('.tag').textContent : '';
+  idlg.showModal();
+}));
+
+/* formulário do quiz: abre o WhatsApp com as respostas preenchidas */
+document.getElementById('qf').addEventListener('submit', e => {
+  e.preventDefault();
+  const f = e.target;
+  const v = n => f.elements[n].value.trim();
+  const linhas = [
+    'Oi, Gabi! Preenchi o formulário na sua página.',
+    'Nome: ' + v('nome'),
+    'Empresa: ' + v('empresa'),
+    'Instagram: ' + v('insta'),
+    'Serviço: ' + v('servico'),
+    'Dificuldade: ' + v('dificuldade'),
+    'Investimento: ' + v('investimento'),
+    'Quando começar: ' + v('quando'),
+    v('msg') ? 'Mensagem: ' + v('msg') : ''
+  ].filter(Boolean).join('\n');
+  window.open('https://wa.me/5511934445511?text=' + encodeURIComponent(linhas), '_blank', 'noopener');
+});
+
+/* quiz antigo, removido */
+const WA = 'https://wa.me/5511934445511';
+const PK = {
+  'Estratégia': 'Calendário editorial e direção de conteúdo para você executar os posts',
+  'Presença': 'Gestão do perfil e calendário para manter consistência sem depender de você',
+  'Crescimento': 'Estratégia, copy de venda e relatório mensal para trazer clientes pelo perfil',
+  'Autoridade': 'Roteiros, edição de vídeo e acompanhamento quinzenal para virar referência no seu segmento'
+};
+const Q = [
+  { t: 'Qual é o seu negócio?', o: ['Saúde ou estética', 'Serviços locais ou alimentação', 'Jurídico, financeiro ou imóveis', 'Infoproduto, moda ou outro'] },
+  { t: 'Quem cuida do Instagram hoje?', o: ['Eu mesmo(a), mas falta tempo', 'Eu posto, mas quero só direção', 'Tenho alguém, mas não dá resultado', 'Ainda não tenho ninguém'] },
+  { t: 'O que você mais quer agora?', o: ['Trazer mais clientes', 'Ser referência no meu segmento', 'Consistência sem depender de mim', 'Uma direção clara para começar'] }
+];
+const MAP3 = ['Crescimento', 'Autoridade', 'Presença', 'Estratégia'];
+const answers = [];
+let cur = 0;
+const stepsEl = document.getElementById('steps');
+const resEl = document.getElementById('res');
+const prog = document.querySelectorAll('#prog span');
+
+function render() {
+  stepsEl.innerHTML = '';
+  const q = Q[cur];
+  const h = document.createElement('p');
+  h.className = 'qt';
+  h.textContent = q.t;
+  const o = document.createElement('div');
+  o.className = 'qo';
+  q.o.forEach((txt, i) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'qb';
+    b.textContent = txt;
+    b.addEventListener('click', () => { answers[cur] = { txt, i }; cur++; update(); });
+    o.appendChild(b);
+  });
+  stepsEl.append(h, o);
+  if (cur > 0) {
+    const back = document.createElement('button');
+    back.type = 'button';
+    back.className = 'qbk';
+    back.textContent = 'Voltar';
+    back.addEventListener('click', () => { cur--; update(); });
+    stepsEl.appendChild(back);
+  }
+}
+
+function update() {
+  prog.forEach((s, i) => s.classList.toggle('on', i < cur));
+  if (cur >= Q.length) {
+    stepsEl.innerHTML = '';
+    document.getElementById('pd').textContent = 'Cada negócio pede um caminho diferente. Me conta o que você respondeu e eu te digo por onde começar.';
+    const msg = 'Oi, Gabi! Fiz o quiz na sua página. Meu negócio: ' + answers[0].txt + '. Hoje: ' + answers[1].txt + '. Objetivo: ' + answers[2].txt + '. Pode me explicar melhor?';
+    document.getElementById('wa').href = WA + '?text=' + encodeURIComponent(msg);
+    resEl.hidden = false;
+  } else {
+    resEl.hidden = true;
+    render();
+  }
+}
+render();
 </script>
 </body>
 </html>
